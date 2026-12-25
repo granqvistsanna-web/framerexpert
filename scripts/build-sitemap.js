@@ -29,7 +29,7 @@ const BASE = 'https://framerexpert.se';
 const STATIC_PAGES = [
   { loc: `${BASE}/`, changefreq: 'weekly', priority: '1.0', lastmod: 'newest' },
   { loc: `${BASE}/blog/`, changefreq: 'weekly', priority: '0.9', lastmod: 'newest' },
-  { loc: `${BASE}/framer-agents-hackathon-2026.html`, changefreq: 'monthly', priority: '0.8', lastmod: '2026-08-13' },
+  { loc: `${BASE}/framer-agents-hackathon-2026.html`, changefreq: 'monthly', priority: '0.8', lastmod: '2026-12-25' },
 ];
 
 function main() {

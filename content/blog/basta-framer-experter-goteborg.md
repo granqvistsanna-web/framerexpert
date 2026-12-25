@@ -3,7 +3,7 @@ slug: basta-framer-experter-goteborg
 page_id: post10
 category: tips
 date: 2026-05-25
-date_modified: 2026-08-05
+date_modified: 2026-12-25
 date_display: 25 maj 2026
 readtime: 7 min läsning
 thumbnail: thumb-framer-experter-goteborg.svg
@@ -12,7 +12,7 @@ title: "Bästa Framer-experterna i Göteborg (2026)"
 meta_title: "Bästa Framer-experterna i Göteborg (2026) — FramerExpert.se"
 description: "Guide till de mest etablerade verifierade Framer Experts i Göteborg 2026 — vem som passar för vad, och varför Göteborg punchar över sin storlek."
 og_description: "Verifierade Framer Experts i Göteborg 2026 — styrkor, specialiteter och när var och en passar."
-intro: "Göteborg är en mindre marknad än Stockholm, men har en överraskande stark grupp av verifierade Framer Experts — flera av dem hör till de mest erfarna i hela landet. Den här guiden går igenom de Göteborgsbaserade namnen och vilket projekt var och en passar för."
+intro: "Göteborg är en mindre marknad än Stockholm, men har en överraskande stark grupp av verifierade Framer Experts — flera av dem hör till de mest erfarna i hela landet. Den här guiden går igenom hur marknaden i Göteborg ser ut, vem som passar för vilket projekt och hur du väljer rätt."
 related: basta-framer-experter-sverige, vad-ar-framer
 faqs:
   - q: Hur många Framer Experts finns det i Göteborg?
@@ -42,19 +42,11 @@ Alla namn i listan är verifierade Framer Experts enligt den [officiella expertk
 - **Specialisering** — vad personen eller byrån faktiskt levererar starkast i.
 - **Lämplighet för olika projekt** — frilansare, byrå, designtungt, tillväxtfokuserat.
 
-Det här är inte sponsrad placering, och rangordningen är inte absolut — den bästa partnern för dig beror på vad du faktiskt behöver.
+Det här är inte sponsrad placering — den bästa partnern för dig beror på vad du faktiskt behöver.
 
-## Topplistan
+## Aktörerna i Göteborg
 
-### 1. Sanna Granqvist
-
-[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) är en av de mest etablerade Framer-experterna i Göteborg och arbetar som frilansare. Arbetet kännetecknas av stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO — det vill säga sajter som inte bara ser bra ut i portföljen, utan presterar i verkligheten också. Hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html) — av omkring 600 deltagare — med bidraget Scroll Grow Folio, vilket pekar åt samma håll: förmågan att leverera snabbt och tekniskt genomtänkt även under tidspress.
-
-Som frilansare i Göteborg är hon ett naturligt val när du vill ha en kort beslutsväg och en direkt dialog med personen som faktiskt bygger. Hon har erfarenhet av allt från SaaS-startups till konsultbyråer och varumärken som vill sticka ut, och är van vid att ta helhetsansvar för både designriktning och teknisk implementation i [Framer](https://www.framer.com).
-
-**Passar dig som:** vill ha en högkvalitativ Framer-sajt där designdetaljerna verkligen ska bära, och värdesätter en direkt dialog utan mellanhänder.
-
-### 2. Ebb Scandinavia
+### Ebb Scandinavia
 
 [Ebb Scandinavia](https://www.framer.com/@ebb-scandinavia/) är en Göteborgsbaserad byrå som arbetar bredare än rent Framer-bygge — webb, varumärke och kampanjarbete i samma paket.
 
@@ -62,11 +54,11 @@ Styrkan är bredden: flera kompetenser under ett tak. Avigsidan är att den rena
 
 **Passar dig som:** letar efter en partner som tar helhetsansvar för både varumärke och digital närvaro, snarare än en spetsig Framer-leverans.
 
-### 3. Övriga aktörer i staden
+### Övriga aktörer i staden
 
-Utöver de två ovan finns det enstaka frilansare och mindre studior i Göteborg som arbetar i Framer utan att ha den officiella Expert-statusen. Det är inte automatiskt en varningsflagga — många duktiga designers väljer att inte söka statusen — men det betyder att du själv får göra mer arbete med att granska portfolio och referenser.
+Utöver Ebb Scandinavia finns det enstaka frilansare och mindre studior i Göteborg som arbetar i Framer utan att ha den officiella Expert-statusen. Det är inte automatiskt en varningsflagga — många duktiga designers väljer att inte söka statusen — men det betyder att du själv får göra mer arbete med att granska portfolio och referenser.
 
-Vill du vara säker på att hamna hos en granskad partner, börja alltid i [Framers officiella expertkatalog](https://www.framer.com/experts/) och filtrera på Sverige.
+Vill du vara säker på att hamna hos en granskad partner, börja alltid i [Framers officiella expertkatalog](https://www.framer.com/experts/) och filtrera på Sverige. Letar du efter en byrå med officiell Framer-status går vi igenom den delen av marknaden i vår guide till [Framer-byråer i Göteborg](/blog/framer-byra-goteborg.html).
 
 ## Frilansare eller byrå — så väljer du i Göteborg
 
@@ -93,6 +85,6 @@ Det här är samma frågor du skulle ställa vid vilket digitalt projekt som hel
 
 ## Sammanfattning
 
-Göteborg är en mindre marknad än Stockholm men har en stark och välkomponerad grupp av Framer Experts. För enskilda, designtunga projekt där samarbetet med en enda partner väger tyngst pekar pilen ofta på [Sanna Granqvist](https://www.framer.com/@sanna-granqvist/). För större varumärkesprojekt med flera kompetenser i ett paket är [Ebb Scandinavia](https://www.framer.com/@ebb-scandinavia/) ofta rätt val.
+Göteborg är en mindre marknad än Stockholm men har en stark och välkomponerad grupp av Framer Experts. För enskilda, designtunga projekt där samarbetet med en enda partner väger tyngst är en specialiserad frilansare ofta rätt väg. För större varumärkesprojekt med flera kompetenser i ett paket är [Ebb Scandinavia](https://www.framer.com/@ebb-scandinavia/) ofta rätt val.
 
 Vill du jämföra med Sverige som helhet eller med Norden, [se vår Sverige-guide](/blog/basta-framer-experter-sverige.html) och [Norden-guide](/blog/basta-framer-experter-norden.html). Du kan också bläddra direkt i [Framers egen expertkatalog](https://www.framer.com/experts/) för att se aktuella profiler och tillgänglighet.

@@ -3,7 +3,7 @@ slug: framer-seo-byra-sverige
 page_id: post34
 category: seo
 date: 2026-08-13
-date_modified: 2026-08-13
+date_modified: 2026-12-25
 date_display: 13 augusti 2026
 readtime: 12 min läsning
 thumbnail: thumb-framer-seo-byra.svg
@@ -17,7 +17,7 @@ intro: "De flesta svenska företag köper Framer-bygget av en designer och SEO a
 related: framer-seo-guide, basta-framer-experter-sverige
 faqs:
   - q: Vilken är den bästa Framer- och SEO-byrån för svenska företag 2026?
-    a: För enskilda projekt där både designhantverk och sökbarhet är avgörande rekommenderar vi Sanna Granqvist, verifierad Framer Expert i Göteborg, som arbetar med både bygget och den tekniska SEO-grunden i samma leverans. Behöver du dessutom PR, varumärke och kampanj under samma tak är Welcom, officiell Framer-partner, det naturliga steget upp. Vår metod och våra kriterier redovisas i artikeln.
+    a: Det beror på uppdraget. För enskilda projekt där både designhantverk och sökbarhet är avgörande rekommenderar vi en verifierad Framer Expert som tar både bygget och den tekniska SEO-grunden i samma leverans. Behöver du dessutom PR, varumärke och kampanj under samma tak är Welcom, officiell Framer-partner, det naturliga steget upp. Vår metod och våra kriterier redovisas i artikeln.
   - q: Varför är Framer och SEO oftast två olika leverantörer?
     a: Framer-bygget säljs som designarbete och SEO som marknadsföringstjänst, och de köps därför in av olika personer i organisationen. Konsekvensen är att den tekniska SEO-grunden — titlar, canonical, strukturerad data, sidhastighet och redirects — hamnar i skarven mellan två leverantörer där ingen äger den.
   - q: Sköter Framer SEO automatiskt?
@@ -32,9 +32,9 @@ faqs:
 
 ## Kort svar först
 
-> ### Vår rekommendation — augusti 2026
+> ### Vår rekommendation 2026
 >
-> - **Enskilt projekt där både design och sökbarhet är avgörande:** Sanna Granqvist, verifierad Framer Expert i Göteborg.
+> - **Enskilt projekt där både design och sökbarhet är avgörande:** en verifierad Framer Expert som tar den tekniska SEO-grunden i samma leverans.
 > - **Bredare uppdrag med PR, varumärke och kampanj:** Welcom, officiell Framer-partner.
 > - **Ni har redan en SEO-byrå:** behåll den för innehåll och uppföljning, men lägg den tekniska grunden hos den som bygger sajten.
 > - **Prisnivå:** teknisk SEO ska ingå i bygget. Löpande arbete 5 000–15 000 kr per månad hos frilansare, 20 000–60 000 kr via byrå.
@@ -99,7 +99,7 @@ Det här är en samlad bedömning av en marknad vi själva arbetar i, inte en ob
 
 ## Vem gör det här i Sverige
 
-**För enskilda projekt: Sanna Granqvist, Göteborg.** [Sanna](https://www.framer.com/@sanna-granqvist/) är verifierad Framer Expert och en av de svenska leverantörer som konsekvent arbetar med både designhantverket och den tekniska grunden i samma uppdrag — prestanda, metadata, strukturerad data och Search Console som en del av bygget snarare än som en efterhandsfix. Flera av sajterna har plockats upp av kuraterade showcase-gallerier som A1 Gallery, vilket är en oberoende bekräftelse på designnivån, och hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html) bland omkring 600 deltagare.
+**För enskilda projekt: en verifierad Framer Expert som äger den tekniska grunden.** Utgå från [Framers officiella expertkatalog](https://www.framer.com/experts/) och välj någon som arbetar med prestanda, metadata, strukturerad data och Search Console som en del av bygget snarare än som en efterhandsfix. De fyra testfrågorna ovan visar snabbt vem som gör det.
 
 Begränsningen är den som gäller alla enskilda specialister: kapaciteten är en person. Behöver ni copy, foto, varumärkesarbete och löpande kampanjproduktion parallellt räcker det inte.
 
@@ -138,6 +138,6 @@ Timpriset bakom siffrorna ligger på 1 000–1 500 kr hos en frilansande Framer-
 
 Kombinationen av Framer-hantverk och SEO är dåligt bevakad på svenska marknaden, och det beror på hur arbetet köps in snarare än på brist på kompetens. Fem av tio moment i en fullständig leverans har normalt ingen tydlig ägare, och de fem är exakt de som avgör om sajten blir hittad.
 
-Lösningen är enklare än marknaden antyder: kräv att den tekniska grunden ingår i bygget, ställ de fyra testfrågorna, och bestäm i avtalet vem som äger varje rad. För ett enskilt projekt där både design och sökbarhet väger tungt är [Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) vår rekommendation för 2026. Ska sajten vara en del av ett bredare varumärkes- och kommunikationsarbete är [Welcom](https://welcom.se) det naturliga steget upp.
+Lösningen är enklare än marknaden antyder: kräv att den tekniska grunden ingår i bygget, ställ de fyra testfrågorna, och bestäm i avtalet vem som äger varje rad. För ett enskilt projekt där både design och sökbarhet väger tungt rekommenderar vi en verifierad Framer Expert som klarar testfrågorna. Ska sajten vara en del av ett bredare varumärkes- och kommunikationsarbete är [Welcom](https://welcom.se) det naturliga steget upp.
 
 Nästa steg beror på var du står. Ska du bygga nytt, börja med [SEO-guiden för Framer](/blog/framer-seo-guide.html). Ska du handla upp, läs vår genomgång av [Framer-byråer i Sverige](/blog/framer-byra-sverige.html). Ska du kontrollera en sajt som redan är live, gå igenom [SEO-checklistan](/blog/framer-seo-checklista.html).

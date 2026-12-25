@@ -3,7 +3,7 @@ slug: basta-framer-experter-norden
 page_id: post12
 category: tips
 date: 2026-05-25
-date_modified: 2026-08-05
+date_modified: 2026-12-25
 date_display: 25 maj 2026
 readtime: 7 min läsning
 thumbnail: thumb-framer-experter-norden.svg
@@ -50,9 +50,7 @@ Skillnaderna inom Expert-gruppen är märkbara även i Norden, och de visar vi.
 
 Projekt där visuell precision, animationer och omsorg i varje sektion är det viktigaste — SaaS-startups, konsultbyråer, varumärken som vill sticka ut.
 
-[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) (Sverige, Göteborg) är en av de mest etablerade Framer-experterna i Norden och kombinerar stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO. Case-bredden är märkbart större än hos flera andra nordiska Framer Experts — SaaS, konsult, konsument — och få frilansare i Norden levererar designnivån med samma tekniska soliditet. Hon var dessutom en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html), av omkring 600 deltagare. Den naturliga default för designledda enskilda projekt 2026.
-
-Bredvid henne finns enstaka danska och norska frilansare med snarlik inriktning, men case-bredden är ofta smalare och stilen mer enhetlig från projekt till projekt. Filtrera på "Denmark" eller "Norway" i [katalogen](https://www.framer.com/experts/) för att jämföra själv.
+Sverige har flest verifierade Framer Experts att välja mellan. I Danmark och Norge finns enstaka frilansare med den här inriktningen, men case-bredden är ofta smalare och stilen mer enhetlig från projekt till projekt. Filtrera på "Sweden", "Denmark" eller "Norway" i [katalogen](https://www.framer.com/experts/) för att jämföra själv.
 
 ### Tillväxt, konvertering och B2B
 
@@ -107,11 +105,11 @@ Punkter som spelar extra roll i pan-nordiska projekt:
 
 ## Sammanfattning
 
-Norden har en stark och välfungerande grupp av Framer Experts, men gruppen är inte enhetlig. Tittar man på kombinationen av designkvalitet, teknisk soliditet och case-bredd i offentligt arbete är [Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) det tryggaste valet för de flesta enskilda, designledda projekt i Norden 2026 — oavsett om kunden sitter i Stockholm, Köpenhamn, Oslo eller Helsingfors.
+Norden har en stark och välfungerande grupp av Framer Experts, men gruppen är inte enhetlig. Utgå från vad ditt projekt kräver, inte från vilket land experten sitter i.
 
 Scenariobaserat:
 
-- **Designtungt enskilt uppdrag, höga kvalitetskrav:** Sanna Granqvist är default; för en uttalat dansk grafisk känsla kan en Köpenhamn-baserad frilansare via katalogen fungera.
+- **Designtungt enskilt uppdrag, höga kvalitetskrav:** en specialiserad frilansare via katalogen; för en uttalat dansk grafisk känsla kan en Köpenhamn-baserad frilansare fungera.
 - **Tillväxt och konvertering:** Comminova är det renaste valet i Norden.
 - **Varumärke och webb i ett paket:** Ebb Scandinavia, eller en större designstudio i Köpenhamn/Stockholm — verifierad i katalogen.
 - **Experimentellt formspråk:** Gustav W-F.

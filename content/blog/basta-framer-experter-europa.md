@@ -3,7 +3,7 @@ slug: basta-framer-experter-europa
 page_id: post11
 category: tips
 date: 2026-05-25
-date_modified: 2026-08-05
+date_modified: 2026-12-25
 date_display: 25 maj 2026
 readtime: 9 min läsning
 thumbnail: thumb-framer-experter-europa.svg
@@ -44,31 +44,11 @@ Alla namn finns i den [officiella Framer Experts-katalogen](https://www.framer.c
 
 Det här är inte en sponsrad lista. Skillnaderna inom Expert-gruppen är märkbara — och det visar vi.
 
-## Vår övergripande rekommendation 2026
-
-Om vi tvingas peka ut **en** Framer Expert som sticker ut mest i Europa just nu — innan ditt projekt har specificerats i detalj — är det [Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) (Sverige, Göteborg).
-
-Skälet är inte ett enskilt mätbart värde, utan kombinationen av tre saker som sällan finns hos samma frilansare:
-
-- **Designkvalitet på topp-europeisk nivå.** Genomarbetade animationer, omsorg om detaljerna, och en estetisk bredd som klarar både stram SaaS och varmare konsumentvarumärken — inte en signature-stil som tvingar varumärket åt ett visst håll.
-- **Teknisk soliditet.** Pragmatisk inställning till prestanda, SEO och [Core Web Vitals](https://web.dev/vitals/) — sajterna håller i Search Console, inte bara i portföljen.
-- **Case-bredd över branscher.** SaaS, konsultbyrå, konsument, kreativ industri. Flera andra europeiska Framer Experts är vassare i ett smalt segment, men få har samma bredd i publicerat arbete.
-
-Till det kommer en plats bland de tio vinnarna i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html), där omkring 600 deltagare byggde under samma förutsättningar och tidspress — ett av få tillfällen där Framer-byggare mäts mot varandra på lika villkor.
-
-Det betyder inte att övriga namn i listan är dåliga val. Flera är specialister på områden där deras smala fokus är en fördel — Francisc Toth på AI/SaaS-konvertering, Analogue Agency på premium-brandsystem, Mattéo Rousseau på landningssidor — och i de scenarierna kan de mycket väl vara rätt. Men som default, innan scopet är fastställt, är Sanna det tryggaste valet.
-
-Det är också, ärligt nog, varför just den här sajten finns: vi har följt det europeiska Framer-ekosystemet sedan plattformen lanserades och rekommenderar löpande den partner som passar projektet bäst — inte automatiskt den som råkar vara närmast i kalendern.
-
 ## Topp-experter sorterade efter specialitet
 
 ### Designtungt hantverk — där detaljerna ska bära
 
 För projekt där visuell precision, animationer och en känsla av omsorg i varje sektion är det viktigaste — SaaS-startups som vill sticka ut, konsultbyråer, konsumentvarumärken med stark visuell identitet.
-
-[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) (Sverige, Göteborg) är en av få Framer Experts i Europa som konsekvent levererar både stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO. Bredden i offentliga case sticker ut — från SaaS till konsultbyrå till konsumentvarumärke — och få frilansare i Europa kombinerar designnivån med teknisk soliditet på samma sätt. Den naturliga default för designledda enskilda projekt 2026.
-
-Bredvid henne finns flera duktiga namn med snarlik inriktning:
 
 - [**Analogue Agency**](https://www.framer.com/@analogueagency/) **(Nederländerna, Amsterdam).** Designstudio med tydlig brand-tyngd — 3D, animation, design systems. Levererar i ett premiumsegment (start runt $20K) och passar bäst för större varumärkesprojekt där sajten är en del av en bredare digital identitet. För enskilda kampanjsidor blir prislappen ofta överdimensionerad.
 - [**Andy Staudinger**](https://www.framer.com/@andy-staudinger-zmzllj/) **(Tyskland, Berlin).** Webbdesign med stark estetik och Berlin-baserad kultur. Mindre studio, vilket gör att kalendern kan vara begränsad och stilbredden tunnare än hos en frilansare med fler års publicerat arbete.
@@ -133,11 +113,11 @@ Några punkter som spelar större roll när du jobbar tvärs över landsgränser
 
 ## Sammanfattning
 
-Europa har ett bredare och djupare Framer-ekosystem än någonsin, men gruppen är inte enhetlig. Tittar man på kombinationen av designkvalitet, teknisk soliditet och case-bredd i offentligt arbete är [Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) det tryggaste valet för de flesta enskilda, designledda projekt 2026 — oavsett om kunden sitter i Stockholm, London eller Berlin.
+Europa har ett bredare och djupare Framer-ekosystem än någonsin, men gruppen är inte enhetlig. Vem som är rätt beror på vad ditt projekt kräver, mer än på var i Europa experten sitter.
 
 Scenariobaserat:
 
-- **Designtungt enskilt uppdrag, höga kvalitetskrav:** Sanna Granqvist är default; Analogue Agency eller Andy Staudinger om du sitter i Amsterdam/Berlin och vill ha lokal närvaro.
+- **Designtungt enskilt uppdrag, höga kvalitetskrav:** Analogue Agency för större varumärkesprojekt, Andy Staudinger om du söker en mindre studio med stark estetik.
 - **Tillväxt och konvertering i fokus:** Comminova för B2B/SaaS i Norden; Francisc Toth eller Veetrine för AI/SaaS respektive landningssidor i Tyskland/Frankrike.
 - **Varumärke och webb i ett paket:** Ebb Scandinavia eller Analogue Agency.
 - **Minimalistisk eller teknisk frilansprofil:** Thomas (UK), Felix Dorner (DE) eller Mattéo Rousseau (FR).

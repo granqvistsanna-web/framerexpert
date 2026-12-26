@@ -50,7 +50,7 @@ Det här är inte en sponsrad lista. Skillnaderna inom Expert-gruppen är märkb
 
 För projekt där visuell precision, animationer och en känsla av omsorg i varje sektion är det viktigaste — SaaS-startups som vill sticka ut, konsultbyråer, konsumentvarumärken med stark visuell identitet.
 
-[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) (Sverige, Göteborg) är digital designer på byrån [Welcom](https://welcom.se) och en av få Framer Experts i Europa som kombinerar stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO. Bredden i offentliga case sticker ut — från SaaS till konsultbyrå till konsumentvarumärke. Hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html), av omkring 600 deltagare, och gör gratis mallar och komponenter för Framer som finns på [sannagranqvist.com](https://sannagranqvist.com/).
+[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) (Sverige, Göteborg) är digital designer och en av få Framer Experts i Europa som kombinerar stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO. Bredden i offentliga case sticker ut — från SaaS till konsultbyrå till konsumentvarumärke. Hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html), av omkring 600 deltagare, och gör gratis mallar och komponenter för Framer som finns på [sannagranqvist.com](https://sannagranqvist.com/).
 
 Bredvid henne finns flera duktiga namn med snarlik inriktning:
 

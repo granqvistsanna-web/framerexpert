@@ -3,7 +3,7 @@ slug: framer-byra-goteborg
 page_id: post32
 category: tips
 date: 2026-08-13
-date_modified: 2026-08-13
+date_modified: 2026-12-26
 date_display: 13 augusti 2026
 readtime: 10 min läsning
 thumbnail: thumb-framer-byra-goteborg.svg
@@ -17,7 +17,7 @@ intro: "Göteborg har ovanligt mycket Framer-kompetens för sin storlek, men den
 related: basta-framer-experter-goteborg, anlita-framer-expert-kostnad
 faqs:
   - q: Finns det Framer-byråer i Göteborg?
-    a: Ja. Göteborg har både frilansande verifierade Framer Experts och byråer som arbetar i Framer, inklusive Welcom som är officiell Framer-partner. Antalet renodlade Framer-byråer är dock litet — de flesta göteborgsbyråer erbjuder Framer som en av flera plattformar snarare än som specialitet.
+    a: Ja. Göteborg har både frilansande verifierade Framer Experts och byråer som arbetar i Framer. Antalet renodlade Framer-byråer är dock litet — de flesta göteborgsbyråer erbjuder Framer som en av flera plattformar snarare än som specialitet.
   - q: Vad kostar en Framer-sajt i Göteborg?
     a: Nivåerna följer resten av Sverige. En landningssida kostar 25 000–60 000 kr hos en frilansande Framer-expert, en företagssajt på 5–8 sidor 60 000–120 000 kr, och en komplett byråleverans med strategi och copy från 150 000 kr. Göteborg har inget lokalt pristillägg jämfört med Stockholm.
   - q: Behöver byrån ligga i Göteborg?
@@ -33,7 +33,7 @@ faqs:
 > ### Framer-byrå i Göteborg — läget augusti 2026
 >
 > - **Renodlade Framer-byråer i staden:** få. Kompetensen sitter främst hos frilansande verifierade Framer Experts.
-> - **Byråer med verifierad Framer-status:** Welcom är officiell Framer-partner och har Framer-kompetens i huset.
+> - **Byråer med verifierad Framer-status:** kontrollera statusen i [Framers partnerkatalog](https://www.framer.com/agencies/).
 > - **Prisnivå:** samma som resten av Sverige, inget lokalt påslag.
 > - **Vanligaste upplägget:** frilansande expert bygger, byrån samordnar när uppdraget är bredare än sajten.
 > - **Det som oftast går fel:** att köpa byråsamordning för ett uppdrag som är en sajt.
@@ -63,7 +63,7 @@ Staden har tre typer av leverantörer, och de är inte utbytbara.
 
 **Frilansande verifierade Framer Experts.** Den grupp som gör Framer på heltid. Göteborg är överrepresenterat här jämfört med stadens storlek, och det är gruppen du vill prata med när sajten i sig är uppdraget. Du får direktkontakt med den som bygger, kortare beslutsvägar och lägre omkostnader. Begränsningen är kapacitet: en person täcker inte copy, foto och varumärke samtidigt.
 
-**Byråer med verifierad Framer-status.** [Welcom](https://welcom.se) är officiell [Framer-partner](https://www.framer.com/agencies/) och en del av Rud Pedersen Group, med Framer-kompetens i huset. Partnerstatus betyder att Framer-arbetet är verifierat på organisationsnivå snarare än löst påklistrat, och den typen av byrå är rätt när uppdraget växer ur en enskild sajt och kräver PR, varumärke och webb samlat.
+**Byråer med verifierad Framer-status.** De finns i [Framers partnerkatalog](https://www.framer.com/agencies/). Partnerstatus betyder att Framer-arbetet är verifierat på organisationsnivå snarare än löst påklistrat, och den typen av byrå är rätt när uppdraget växer ur en enskild sajt och kräver PR, varumärke och webb samlat.
 
 **Göteborgsbyråer som lagt till Framer.** Den största gruppen. Bra kommunikationsbyråer som byggt i WordPress i tio år och nu erbjuder Framer också. Här varierar hantverket mest, och det är här du behöver ställa flest frågor — inte av misstro, utan för att Framer-kunskapen kan sitta hos en enskild person som råkar vara upptagen när ditt projekt startar.
 

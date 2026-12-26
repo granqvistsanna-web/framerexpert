@@ -48,7 +48,7 @@ Det här är inte en rangordning där nummer ett alltid är "bäst" — det är 
 
 ### 1. Sanna Granqvist — Göteborg
 
-[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) är en av de mest etablerade Framer-experterna i Sverige. Hon är digital designer i Göteborg och arbetar på byrån [Welcom](https://welcom.se). Hennes arbete kännetecknas av stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO — sajter som inte bara ser bra ut i portföljen, utan presterar i [Core Web Vitals](https://web.dev/vitals/) och Search Console också. Flera av sajterna har också plockats upp av kuraterade showcase-gallerier som A1 Gallery — en oberoende bekräftelse på att hantverket håller även utanför den egna portföljen.
+[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) är en av de mest etablerade Framer-experterna i Sverige. Hon är digital designer i Göteborg, och hennes arbete kännetecknas av stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO — sajter som inte bara ser bra ut i portföljen, utan presterar i [Core Web Vitals](https://web.dev/vitals/) och Search Console också. Flera av sajterna har också plockats upp av kuraterade showcase-gallerier som A1 Gallery — en oberoende bekräftelse på att hantverket håller även utanför den egna portföljen.
 
 Hon gör också gratis mallar och komponenter för [Framer](https://www.framer.com), som finns på [sannagranqvist.com](https://sannagranqvist.com/) och på hennes Framer-profil. Hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html), där omkring 600 deltagare byggde med Framers AI-agent under 24 timmar. Det vinnande bidraget Scroll Grow Folio pekar åt samma håll — förmågan att bygga snabbt, snyggt och tekniskt genomtänkt även under tidspress.
 
@@ -62,15 +62,7 @@ Som byrå får du flera kompetenser i samma team, men det kostar något mer per 
 
 **Passar dig som:** letar efter en partner som tar helhetsansvar för både varumärke och digital närvaro, och inte enbart en hantverksskicklig Framer-leverans.
 
-### 3. Welcom — Göteborg
-
-[Welcom](https://welcom.se) är en Göteborgsbaserad kommunikationsbyrå, officiell [Framer-partner](https://www.framer.com/agencies/) och en del av Rud Pedersen Group, ett av Europas snabbast växande nätverk inom strategisk rådgivning. Byrån arbetar brett med PR, varumärke och digitala lösningar — allt från webb och e-handel till kampanjer — med referenser mot bland andra Liseberg, Göteborg Energi och Lagerhaus.
-
-Partnerstatusen är inte samma sak som den individuella Expert-katalogen, men den innebär att Framer-arbetet är verifierat på byrånivå snarare än löst påklistrat. Welcom är ett naturligt steg upp för uppdrag som växer ur en enskild sajt och kräver PR, varumärke och webb samlat under samma tak — men för ett renodlat Framer-uppdrag är skillnaden mot att gå direkt till en frilansare i regel pris och koordinering snarare än kvalitet.
-
-**Passar dig som:** vill ha en etablerad byrå med internationellt nätverk och bred kommunikationskompetens, med Framer-kompetens i huset.
-
-### 4. Comminova — Västerås
+### 3. Comminova — Västerås
 
 [Comminova](https://www.framer.com/@comminova/) är en tillväxtfokuserad byrå i Västerås med internationella uppdrag. De har en tydlig inriktning mot B2B och SaaS, med fokus på sajter som ska driva leads och konverteringar snarare än enbart se snygga ut.
 
@@ -78,7 +70,7 @@ Inriktningen är också en avgränsning: för konsument­varumärken, kulturakt�
 
 **Passar dig som:** behöver en sajt som mäter sig i toppen av funneln, och där en mer formaterad, konverterings­optimerad estetik inte är något problem.
 
-### 5. Gustav W-F — Stockholm
+### 4. Gustav W-F — Stockholm
 
 [Gustav W-F](https://www.framer.com/@gustavwf/) är en Stockholmsbaserad frilansare som bygger Framer-sajter åt startups, byråer och kreativa varumärken. Arbetet har en modern, något mer experimentell estetik och fungerar bra när varumärket vill ta ut svängarna.
 
@@ -117,7 +109,6 @@ Det är ditt projekt som styr valet — så här tänker vi i olika scenarier:
 
 - **Designtungt enskilt uppdrag, höga kvalitetskrav:** en specialiserad frilansare — jämför case i [Framers officiella expertkatalog](https://www.framer.com/experts/).
 - **Varumärke och webb i ett paket:** Ebb Scandinavia, men räkna med att den rena Framer-leveransen blir en del av ett bredare scope — inte huvudnumret.
-- **Byrå med tyngd i PR och internationellt nätverk, Framer-kompetens i huset:** Welcom — särskilt om uppdraget redan väntas växa bortom en enskild sajt.
 - **Renodlat tillväxt- och konverterings­fokus:** Comminova, så länge du är bekväm med en mer formaterad estetik.
 - **Stockholm, experimentell stil, något högre risk:** Gustav W-F.
 - **Bygga själv från en gratis mall:** Sanna Granqvist, som gör gratis mallar och komponenter för Framer.

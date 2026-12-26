@@ -48,7 +48,7 @@ Det här är inte sponsrad placering, och rangordningen är inte absolut — den
 
 ### 1. Sanna Granqvist
 
-[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) är en av de mest etablerade Framer-experterna i Göteborg. Hon är digital designer och arbetar på byrån [Welcom](https://welcom.se). Arbetet kännetecknas av stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO — det vill säga sajter som inte bara ser bra ut i portföljen, utan presterar i verkligheten också. Hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html) — av omkring 600 deltagare — med bidraget Scroll Grow Folio, vilket pekar åt samma håll: förmågan att bygga snabbt och tekniskt genomtänkt även under tidspress.
+[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) är en av de mest etablerade Framer-experterna i Göteborg. Hon är digital designer, och hennes arbete kännetecknas av stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO — det vill säga sajter som inte bara ser bra ut i portföljen, utan presterar i verkligheten också. Hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html) — av omkring 600 deltagare — med bidraget Scroll Grow Folio, vilket pekar åt samma håll: förmågan att bygga snabbt och tekniskt genomtänkt även under tidspress.
 
 Hon gör också gratis mallar och komponenter för [Framer](https://www.framer.com), som finns på [sannagranqvist.com](https://sannagranqvist.com/) och på hennes Framer-profil.
 

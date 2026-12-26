@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#27272A">
+  <meta name="color-scheme" content="dark">
+  <title>Synas i ChatGPT och AI-sökning med Framer (2026)</title>
+  <meta name="description" content="Så syns din Framer-sajt i ChatGPT, Google AI Overviews och Perplexity. Vilka robotar du släpper in, om llms.txt behövs och hur du skriver svar.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Synas i ChatGPT och AI-sökning med Framer (2026)">
+  <meta property="og:description" content="Vilka robotar du ska släppa in, om llms.txt behövs och vad Google, OpenAI och Anthropic själva skriver.">
+  <meta property="og:url" content="https://framerexpert.se/blog/framer-ai-sok.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:site_name" content="FramerExpert.se">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta property="article:author" content="FramerExpert">
+  <meta property="og:image" content="https://framerexpert.se/assets/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://framerexpert.se/assets/og-default.png">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://framerexpert.se/blog/framer-ai-sok.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.17/dist/lenis.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://framerexpert.se/#organization",
+        "name": "FramerExpert.se",
+        "alternateName": "FramerExpert",
+        "url": "https://framerexpert.se/",
+        "description": "Svensk kunskapskälla med guider, tips och expertkunskap om Framer-plattformen.",
+        "foundingDate": "2026-04",
+        "inLanguage": "sv",
+        "areaServed": { "@type": "Country", "name": "Sverige" },
+        "knowsAbout": [
+          "Framer",
+          "Framer CMS",
+          "webbdesign",
+          "teknisk SEO",
+          "Core Web Vitals",
+          "migrering från WordPress till Framer",
+          "Framer-mallar"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://framerexpert.se/#website",
+        "url": "https://framerexpert.se/",
+        "name": "FramerExpert.se",
+        "description": "Sveriges kunskapskälla för Framer. Guider, tips och expertkunskap.",
+        "inLanguage": "sv",
+        "publisher": { "@id": "https://framerexpert.se/#organization" }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://framerexpert.se/blog/framer-ai-sok.html#article",
+    "headline": "Synas i ChatGPT och AI-sökning med Framer (2026)",
+    "description": "Vilka robotar du ska släppa in, om llms.txt behövs och vad Google, OpenAI och Anthropic själva skriver.",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "author": { "@id": "https://framerexpert.se/#organization" },
+    "publisher": { "@id": "https://framerexpert.se/#organization" },
+    "isPartOf": { "@id": "https://framerexpert.se/#website" },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://framerexpert.se/blog/framer-ai-sok.html" },
+    "image": "https://framerexpert.se/assets/og-default.png",
+    "inLanguage": "sv"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Hem", "item": "https://framerexpert.se/" },
+      { "@type": "ListItem", "position": 2, "name": "Blogg", "item": "https://framerexpert.se/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Synas i ChatGPT och AI-sökning med Framer (2026)" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Hur syns min hemsida i ChatGPT?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tillåt roboten OAI-SearchBot i robots.txt, se till att sidorna går att läsa utan JavaScript och skriv tydliga svar på frågor som dina kunder ställer. Det ger dig en möjlighet att visas, men ingen kan garantera det."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kan jag blockera AI-träning och ändå synas i AI-sökning?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. OpenAI och Anthropic har separata robotar för träning och sökning. Blockera GPTBot och ClaudeBot men tillåt OAI-SearchBot och Claude-SearchBot."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Behöver en Framer-sajt llms.txt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nej. Google Sök ignorerar filen, och nyttan hos andra tjänster är osäker. Vill du ha en laddar du upp den under Files i Framers hostinginställningar, vilket kräver Pro eller Enterprise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Är AEO något annat än SEO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AEO står för Answer Engine Optimization och handlar om att bli källa i AI-svar. Grunden är densamma som i SEO: sidor som går att hitta, läsa och lita på."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="post37">
+
+  <!-- NAVIGATION -->
+  <nav data-twostep-nav data-nav-status="not-active" class="twostep-nav">
+    <div data-nav-toggle="close" class="twostep-nav__bg"></div>
+    <div class="twostep-nav__wrap">
+      <div class="twostep-nav__width">
+        <div class="twostep-nav__bar">
+          <div class="twostep-nav__back">
+            <div class="twostep-nav__back-bg"></div>
+          </div>
+          <div class="twostep-nav__top">
+            <a href="/" class="twostep-nav__logo">
+              framer.expert
+            </a>
+            <button data-nav-toggle="toggle" class="twostep-nav__toggle" aria-label="Öppna meny" aria-expanded="false">
+              <div class="twostep-nav__toggle-bar"></div>
+              <div class="twostep-nav__toggle-bar"></div>
+            </button>
+            <div class="twostep-nav__top-line"></div>
+          </div>
+          <div class="twostep-nav__bottom">
+            <div class="twostep-nav__bottom-overflow">
+              <div class="twostep-nav__bottom-inner">
+                <div class="twostep-nav__bottom-row">
+                  <div class="twostep-nav__bottom-col">
+                    <div class="twostep-nav__info">
+                      <ul class="twostep-nav__ul">
+                        <li class="twostep-nav__li">
+                          <a href="/blog/" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-span" data-i18n="nav.blog">Blogg</span></a>
+                        </li>
+                      </ul>
+                      <ul class="twostep-nav__ul is--small">
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=getting-started" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.getting-started">Kom igång</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=comparison" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.comparison">Jämförelse</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=tips" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.tips">Tips</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=seo" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.seo">SEO</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=cms" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.cms">CMS</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="https://www.framer.com" target="_blank" rel="noopener" class="twostep-nav__link"><span class="twostep-nav__link-eyebrow">Framer.com</span></a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- BREADCRUMBS -->
+  <div class="breadcrumbs container">
+    <ol class="breadcrumbs__list">
+      <li><a href="/" data-i18n="nav.home">Hem</a></li>
+      <li><a href="/blog/" data-i18n="nav.blog">Blogg</a></li>
+      <li><span aria-current="page">Synas i ChatGPT och AI-sökning med Framer (2026)</span></li>
+    </ol>
+  </div>
+
+  <!-- ARTICLE -->
+  <article class="container">
+    <header class="blog-post__header">
+      <div class="blog-post__meta">
+        <span class="blog-post__category">SEO</span>
+        <time datetime="2026-12-26">26 december 2026</time>
+        <span>7 min läsning</span>
+      </div>
+      <h1 class="blog-post__title">Synas i ChatGPT och AI-sökning med Framer (2026)</h1>
+      <p class="blog-post__intro">Allt fler frågar en AI i stället för att klicka sig genom sökresultat. Råden om hur du syns där är många, och en del är rena gissningar. Vi har gått igenom vad Google, OpenAI, Anthropic och Perplexity själva dokumenterar och vad det betyder för en Framer-sajt.</p>
+    </header>
+
+    <div class="blog-post__content">
+      <h2>Det korta svaret</h2>
+      <p>För att synas i AI-sökning behöver din sajt vara öppen för tjänsternas sökrobotar, gå att läsa utan JavaScript och innehålla tydliga svar. Framer löser det mesta av tekniken. Innehållet och valet av robotar är ditt jobb.</p>
+      <aside class="blog-post__factbox">
+        <h3>Viktigast att veta</h3>
+        <ul>
+          <li><strong>Google</strong> kräver ingen särskild kod. Sidan ska vara indexerad och kunna visas med ett textutdrag.</li>
+          <li><strong>ChatGPT</strong> hittar sidor med roboten <code>OAI-SearchBot</code>. Blockerar du den visas du inte i söksvaren.</li>
+          <li><strong>Träning och sökning</strong> styrs av olika robotar. Du kan säga nej till det ena och ja till det andra.</li>
+          <li><strong>llms.txt</strong> ignoreras av Google och har osäker effekt i övrigt.</li>
+        </ul>
+      </aside>
+      <h2>Hur AI-tjänsterna hittar din sida</h2>
+      <p>AI-svar med källor bygger i regel på sökning. Tjänsten letar upp sidor, läser dem och länkar till några av dem. En sida som inte går att hitta eller läsa kan därför inte heller bli källa.</p>
+      <p>För Google gäller samma grund som i vanlig sökning. En sida måste vara indexerad och kunna visas med utdrag för att komma med i AI Overviews och AI Mode, och Google skriver i sin <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">guide om AI-optimering</a> att det inte krävs någon särskild markup.</p>
+      <p>ChatGPT, Claude och Perplexity använder egna robotar. Alla tre bolagen beskriver vilka de är och vad de gör: <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">OpenAI</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-prevent-crawling" target="_blank" rel="noopener">Anthropic</a> och <a href="https://docs.perplexity.ai/guides/bots" target="_blank" rel="noopener">Perplexity</a>.</p>
+      <h2>Vad Framer redan gör åt dig</h2>
+      <p>Tekniken är till stor del klar när du publicerar. Framer skapar sitemap och robots.txt automatiskt och förrenderar sidorna, så robotar som inte kör JavaScript får en färdig version att läsa.</p>
+      <p>Du behöver fortfarande skriva titel och beskrivning för varje sida, hålla ordning på rubrikerna och se till att viktiga sidor inte är dolda för sökmotorer. Hela genomgången finns i vår <a href="/blog/framer-seo-guide.html">guide till SEO i Framer</a>.</p>
+      <h2>Vilka robotar ska du släppa in?</h2>
+      <p>Släpp in sökrobotarna om du vill synas. Träningsrobotarna är en separat fråga, och svaret beror på hur du ser på att ditt innehåll används för att träna modeller.</p>
+      <div class="blog-post__table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Robot</th><th scope="col">Används till</th><th scope="col">Om du blockerar den</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><code>OAI-SearchBot</code></th><td>Sökning i ChatGPT</td><td>Sajten visas inte i söksvaren, men kan dyka upp som navigeringslänk</td></tr>
+            <tr><th scope="row"><code>Claude-SearchBot</code></th><td>Sökning i Claude</td><td>Synligheten kan minska</td></tr>
+            <tr><th scope="row"><code>PerplexityBot</code></th><td>Sökning i Perplexity</td><td>Perplexity kan inte använda roboten för att visa och länka sajten</td></tr>
+            <tr><th scope="row"><code>GPTBot</code></th><td>Träning hos OpenAI</td><td>Innehållet ska inte användas för träning. Sökningen styrs separat</td></tr>
+            <tr><th scope="row"><code>ClaudeBot</code></th><td>Träning hos Anthropic</td><td>Framtida innehåll ska inte användas för träning</td></tr>
+            <tr><th scope="row"><code>Google-Extended</code></th><td>Träning och vissa andra Google-produkter</td><td>Påverkar varken synlighet eller ranking i Google Sök</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Det finns också hämtningar som en användare själv sätter i gång, till exempel genom att klistra in din länk i chatten. <code>Claude-User</code> följer robots.txt. OpenAI skriver att reglerna kanske inte gäller för <code>ChatGPT-User</code>, och Perplexity att <code>Perplexity-User</code> i regel bortser från dem.</p>
+      <h2>Så lägger du in en egen robots.txt i Framer</h2>
+      <p>Du behöver bara en egen fil om du vill blockera något. Den automatiska räcker för de flesta. Egna filer kräver Pro eller Enterprise.</p>
+      <ul>
+        <li>Skapa en textfil som heter <code>robots.txt</code>.</li>
+        <li>Öppna <strong>Site Settings</strong>, gå till <strong>Hosting</strong> och sedan <strong>Files</strong>.</li>
+        <li>Klicka på <strong>Add</strong>, ladda upp filen och sätt sökvägen till <code>/</code>.</li>
+        <li>Publicera sajten.</li>
+        <li>Öppna <code>dindomän.se/robots.txt</code> och kontrollera innehållet.</li>
+      </ul>
+      <p>Din fil ersätter Framers helt. Titta därför på den automatiska filen först och ta med det du vill behålla, framför allt raden som pekar ut din sitemap.</p>
+      <p>För att säga nej till träning men ja till sökning lägger du in två rader per robot:</p>
+      <ul>
+        <li><code>User-agent: GPTBot</code> och på nästa rad <code>Disallow: /</code></li>
+        <li><code>User-agent: ClaudeBot</code> och på nästa rad <code>Disallow: /</code></li>
+        <li><code>User-agent: Google-Extended</code> och på nästa rad <code>Disallow: /</code></li>
+      </ul>
+      <p>OpenAI skriver att en ändring kan ta ungefär ett dygn att slå igenom i sökningen.</p>
+      <h2>Behöver du llms.txt?</h2>
+      <p>Nej, men den skadar inte. En llms.txt är en textfil i roten som sammanfattar sajten för språkmodeller. I Framer laddar du upp den på samma sätt som robots.txt.</p>
+      <p>Uppgifterna om nyttan går isär. Google skriver att Sök ignorerar filen. Framers hjälpsida uppger att OpenAI, Claude och Perplexity använder den, men vi hittar inget om det i de sidor om robotar som bolagen själva publicerar.</p>
+      <p>Vår bedömning är att den är billig att göra och ska komma sist på listan. Vi har själva en på <code>framerexpert.se/llms.txt</code>, och vi räknar inte med att den avgör något.</p>
+      <h2>Skriv så att svaret går att lyfta ut</h2>
+      <p>Här slutar dokumentationen och vår bedömning tar vid. Ingen av tjänsterna har publicerat ett recept för att bli citerad, men de här vanorna gör texten lättare att använda som källa, och bättre för läsaren:</p>
+      <ul>
+        <li><strong>Svara direkt under rubriken.</strong> Förklara efteråt.</li>
+        <li><strong>Skriv ut siffror, datum och villkor.</strong> "Från 25 000 kr i december 2026" går att citera. "Prisvärt" gör det inte.</li>
+        <li><strong>Låt varje avsnitt stå för sig självt.</strong> Upprepa vad det gäller i stället för att skriva "som vi nämnde ovan".</li>
+        <li><strong>Håll fakta i text.</strong> Ett pris som bara finns i en bild är svårare att hitta.</li>
+        <li><strong>Visa vem som står bakom och när sidan uppdaterades.</strong></li>
+        <li><strong>Ha något eget.</strong> Egna priser, mätningar och erfarenheter finns inte redan på hundra andra sidor.</li>
+      </ul>
+      <p>En vanlig svaghet på företagssajter är att det viktigaste saknas i klartext: vad ni gör, för vem, var och vad det kostar. Börja där.</p>
+      <h2>Hjälper strukturerad data?</h2>
+      <p>Den är inte ett krav. Google skriver uttryckligen att strukturerad data inte behövs för de generativa AI-funktionerna. Den fyller fortfarande en uppgift i vanlig sökning, för de typer av utökade resultat som Google stöder.</p>
+      <p>Ett råd har blivit gammalt. Google slutade visa utfällbara FAQ-resultat i maj 2026, så <code>FAQPage</code> ger inte längre större plats i Google. Frågor och svar på sidan kan ändå vara värda att ha för läsarens skull. Hur du lägger in schema går vi igenom i <a href="/blog/framer-strukturerad-data.html">artikeln om strukturerad data i Framer</a>.</p>
+      <h2>Så följer du upp</h2>
+      <p>Du får ingen exakt siffra på hur ofta du nämns, men tre källor tillsammans ger en rimlig bild:</p>
+      <ul>
+        <li><strong>Trafikkällor.</strong> Leta efter <code>chatgpt.com</code>, <code>perplexity.ai</code> och <code>claude.ai</code> i ditt analysverktyg.</li>
+        <li><strong>Egna frågor.</strong> Skriv ner tio frågor som en kund skulle ställa. Ställ dem en gång i månaden och notera vilka källor som visas.</li>
+        <li><strong>Search Console.</strong> Kontrollera att sidorna är indexerade och att sajten inte är bortvald i inställningen för generativ AI.</li>
+      </ul>
+      <p>Svaren varierar mellan gånger och användare, så jämför över flera månader. Framer har också en gratis <a href="https://www.framer.com/aeo" target="_blank" rel="noopener">AEO-skanner</a>. Poängen bygger på Framers egen metod, och de beskriver den själva som vägledning.</p>
+      <h2>Vanliga frågor</h2>
+      <h3>Hur syns min hemsida i ChatGPT?</h3>
+      <p>Tillåt roboten OAI-SearchBot i robots.txt, se till att sidorna går att läsa utan JavaScript och skriv tydliga svar på frågor som dina kunder ställer. Det ger dig en möjlighet att visas, men ingen kan garantera det.</p>
+      <h3>Kan jag blockera AI-träning och ändå synas i AI-sökning?</h3>
+      <p>Ja. OpenAI och Anthropic har separata robotar för träning och sökning. Blockera GPTBot och ClaudeBot men tillåt OAI-SearchBot och Claude-SearchBot.</p>
+      <h3>Behöver en Framer-sajt llms.txt?</h3>
+      <p>Nej. Google Sök ignorerar filen, och nyttan hos andra tjänster är osäker. Vill du ha en laddar du upp den under Files i Framers hostinginställningar, vilket kräver Pro eller Enterprise.</p>
+      <h3>Är AEO något annat än SEO?</h3>
+      <p>AEO står för Answer Engine Optimization och handlar om att bli källa i AI-svar. Grunden är densamma som i SEO: sidor som går att hitta, läsa och lita på.</p>
+      <h2>Sammanfattning</h2>
+      <p>Håll sökrobotarna välkomna, se till att varje sida är indexerad och skriv svar som går att förstå utan resten av texten. Lägg tiden på innehållet före llms.txt och extra schema. Börja med att gå igenom sajten mot vår <a href="/blog/framer-seo-checklista.html">SEO-checklista för Framer</a>, eftersom samma grund bär både vanlig sökning och AI-svar.</p>
+    </div>
+
+    <!-- Related Articles -->
+    <aside class="blog-post__related">
+      <h2 class="blog-post__related-title" data-i18n="post.related">Relaterade artiklar</h2>
+      <div class="blog-post__related-grid">
+        <a href="/blog/framer-seo-guide.html" class="card">
+          <div class="card__image">
+            <img src="../assets/thumb-framer-seo.svg" alt="Framer SEO (2026): Så optimerar du din sajt för Google" loading="lazy">
+          </div>
+          <p class="card__text"><strong>Framer SEO (2026): Så optimerar du din sajt för Google</strong> — <span>Framer SEO 2026 — komplett guide till titlar, strukturerad data, Core Web Vitals och sitemap. Så får du Framer-sajten att ranka i Google.</span></p>
+        </a>
+        <a href="/blog/framer-strukturerad-data.html" class="card">
+          <div class="card__image">
+            <img src="../assets/thumb-framer-jsonld.svg" alt="Strukturerad data i Framer (2026): Så lägger du till JSON-LD-schema" loading="lazy">
+          </div>
+          <p class="card__text"><strong>Strukturerad data i Framer (2026): Så lägger du till JSON-LD-schema</strong> — <span>Vilka scheman ger rich results, hur du lägger in dem via custom code, och hur du validerar utan att bryta något.</span></p>
+        </a>
+      </div>
+    </aside>
+  </article>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__left">&copy; <span data-current-year>2026</span> FramerExpert.se</span>
+      <div class="footer__links">
+        <button class="lang-toggle" id="langToggle" aria-label="Byt språk">
+          <span class="lang-toggle__option is-active" data-lang="sv">SV</span>
+          <span class="lang-toggle__divider">/</span>
+          <span class="lang-toggle__option" data-lang="en">EN</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/CustomEase.min.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/init.js"></script>
+</body>
+</html>

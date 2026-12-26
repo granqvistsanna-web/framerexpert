@@ -3,7 +3,7 @@ slug: anlita-framer-expert-kostnad
 page_id: post30
 category: tips
 date: 2026-08-12
-date_modified: 2026-08-13
+date_modified: 2026-12-26
 date_display: 12 augusti 2026
 readtime: 11 min läsning
 thumbnail: thumb-anlita-kostnad.svg
@@ -25,7 +25,7 @@ faqs:
   - q: Varför skiljer offerterna så mycket för samma projekt?
     a: Nästan alltid för att de innehåller olika saker. Copy, bilder, CMS-struktur, animationer, migrering av gammalt innehåll, antal revideringsrundor och överlämning är poster som antingen ingår eller inte. Utan en gemensam brief jämför du inte samma arbete.
   - q: Vad kostar det att låta någon sköta sajten löpande efter lansering?
-    a: Ett löpande avtal på 4–10 timmar i månaden kostar 5 000–15 000 kr per månad hos en frilansande Framer-expert. Utöver det tillkommer Framers abonnemang på cirka 25–30 USD per månad för Pro-planen och en domän på 100–200 kr per år.
+    a: Ett löpande avtal på 4–10 timmar i månaden kostar 5 000–15 000 kr per månad hos en frilansande Framer-expert. Utöver det tillkommer Framers abonnemang, 30 euro per månad för Pro-planen vid årsbetalning, och en domän på 100–200 kr per år.
   - q: Vad kostar det att migrera en befintlig WordPress-sajt till Framer?
     a: Migrering tillkommer utöver bygget och kostar 25 000–75 000 kr hos en frilansare för en normalstor sajt. Priset styrs av antalet inlägg som ska flyttas, hur många redirects som krävs och om innehållet behöver struktureras om för Framers CMS.
 ---
@@ -180,7 +180,7 @@ Sajten är inte en engångskostnad. Utöver Framers abonnemang och domänen till
 
 > ### Löpande kostnader efter lansering
 >
-> - **Framer Pro:** cirka 25–30 USD per månad och sajt
+> - **Framer Pro:** 30 euro per månad och sajt vid årsbetalning
 > - **Domän, .se:** 100–200 kr per år
 > - **Löpande avtal, frilansare, 4–10 timmar i månaden:** 5 000–15 000 kr per månad
 > - **Löpande avtal, byrå:** 20 000–60 000 kr per månad

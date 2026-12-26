@@ -17,7 +17,7 @@ faqs:
   - q: Kan en Framer-sajt ranka lika bra som en WordPress-sajt?
     a: Ja — och ofta bättre. Prestanda är en rankningssignal och Framer levererar snabbare sidor än de flesta WordPress-installationer utan extra optimering.
   - q: Behöver jag lägga till JSON-LD manuellt i Framer?
-    a: För bloggartiklar och FAQ — ja, via custom code i page settings. Framer lägger själv till grundläggande meta men inte artikelspecifik strukturerad data.
+    a: För bloggartiklar ja, via custom code i page settings. Framer lägger själv till grundläggande meta men inte artikelspecifik strukturerad data.
   - q: Skapar Framer en sitemap automatiskt?
     a: Ja, på /sitemap.xml. Du behöver bara skicka in den i Google Search Console en gång.
   - q: Påverkar Framers animationer Core Web Vitals?
@@ -57,15 +57,14 @@ Byt aldrig URL på en sida som redan har trafik utan att sätta upp en 301-redir
 
 ## Strukturerad data (JSON-LD)
 
-Framer stöder custom code i sidans `<head>`, vilket betyder att du kan lägga till JSON-LD-schemas för artiklar, FAQ, brödsmulor och produkter. Det ger dig tillgång till rich results i Google — till exempel FAQ-dropdowns, stjärnbetyg och artikelhuvuden med bild. Vi går igenom varje schema, med exempel och validering, i djupdykningen om [strukturerad data i Framer](/blog/framer-strukturerad-data.html).
+Framer stöder custom code i sidans `<head>`, vilket betyder att du kan lägga till JSON-LD-schemas för artiklar, FAQ, brödsmulor och produkter. Det ger dig tillgång till rich results i Google — till exempel stjärnbetyg, brödsmulor och artikelträffar med bild. Vi går igenom varje schema, med exempel och validering, i djupdykningen om [strukturerad data i Framer](/blog/framer-strukturerad-data.html).
 
-Börja enkelt: **BlogPosting** för bloggposter, **BreadcrumbList** för navigering och **FAQPage** där du har frågor och svar. Lägg till fler scheman först när grunderna är på plats.
+Börja enkelt: **BlogPosting** för bloggposter och **BreadcrumbList** för navigering. **FAQPage** kan du hoppa över för Googles del, eftersom Google slutade visa utfällbara FAQ-resultat den 7 maj 2026. Lägg till fler scheman först när grunderna är på plats.
 
 När du är redo att gå vidare är de vanligaste nästa stegen:
 
 - **Organization** på startsidan — ger logotyp och länkar till sociala kanaler i kunskapspanelen
 - **Product** och **Review** för e-handel eller tjänstesidor
-- **HowTo** för stegvisa guider
 - **Article** om posten är mer nyhetsinriktad än en blogg
 
 Undvik att stapla schema för skojs skull. Google bestraffar irrelevant eller vilseledande strukturerad data, så lägg bara till det som speglar vad sidan faktiskt handlar om.
@@ -135,7 +134,7 @@ En pragmatisk ordning att arbeta i:
 
 - Page settings per sida: title, description, canonical, OG-bild.
 - Slugs: korta, beskrivande, utan datum.
-- JSON-LD för artikel, brödsmulor och FAQ — validera innan publicering.
+- JSON-LD för artikel och brödsmulor, validerad innan publicering.
 - Bilder komprimerade, alt-text skriven, dimensioner satta.
 - Sitemap inskickad i Search Console, interna länkar på plats.
 - PageSpeed Insights kört på varje viktig sida.

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#27272A">
+  <meta name="color-scheme" content="dark">
+  <title>Koppla Claude Code till Framer (2026): Så gör du med MCP</title>
+  <meta name="description" content="Koppla Claude Code till Framer med tre kommandon. Så fungerar Framer MCP, vad du kan be om, vad det kostar och hur du skyddar en sajt som är live.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Koppla Claude Code till Framer (2026): Steg för steg med Framer MCP">
+  <meta property="og:description" content="Tre kommandon, en säker första uppgift och reglerna som skyddar en sajt som redan är live.">
+  <meta property="og:url" content="https://framerexpert.se/blog/framer-claude-code.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:site_name" content="FramerExpert.se">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta property="article:author" content="FramerExpert">
+  <meta property="og:image" content="https://framerexpert.se/assets/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://framerexpert.se/assets/og-default.png">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://framerexpert.se/blog/framer-claude-code.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.17/dist/lenis.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://framerexpert.se/#organization",
+        "name": "FramerExpert.se",
+        "alternateName": "FramerExpert",
+        "url": "https://framerexpert.se/",
+        "description": "Svensk kunskapskälla med guider, tips och expertkunskap om Framer-plattformen.",
+        "foundingDate": "2026-04",
+        "inLanguage": "sv",
+        "areaServed": { "@type": "Country", "name": "Sverige" },
+        "knowsAbout": [
+          "Framer",
+          "Framer CMS",
+          "webbdesign",
+          "teknisk SEO",
+          "Core Web Vitals",
+          "migrering från WordPress till Framer",
+          "Framer-mallar"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://framerexpert.se/#website",
+        "url": "https://framerexpert.se/",
+        "name": "FramerExpert.se",
+        "description": "Sveriges kunskapskälla för Framer. Guider, tips och expertkunskap.",
+        "inLanguage": "sv",
+        "publisher": { "@id": "https://framerexpert.se/#organization" }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://framerexpert.se/blog/framer-claude-code.html#article",
+    "headline": "Koppla Claude Code till Framer (2026): Steg för steg med Framer MCP",
+    "description": "Tre kommandon, en säker första uppgift och reglerna som skyddar en sajt som redan är live.",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "author": { "@id": "https://framerexpert.se/#organization" },
+    "publisher": { "@id": "https://framerexpert.se/#organization" },
+    "isPartOf": { "@id": "https://framerexpert.se/#website" },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://framerexpert.se/blog/framer-claude-code.html" },
+    "image": "https://framerexpert.se/assets/og-default.png",
+    "inLanguage": "sv"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Hem", "item": "https://framerexpert.se/" },
+      { "@type": "ListItem", "position": 2, "name": "Blogg", "item": "https://framerexpert.se/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Koppla Claude Code till Framer (2026): Steg för steg med Framer MCP" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Behöver jag kunna koda för att koppla Claude Code till Framer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nej, men du behöver kunna klistra in kommandon i en terminal. Vill du slippa terminalen kan du ansluta Framer i Claude-appen via Claude Directory."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Drar Claude Code Framers AI-krediter?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Framer skriver att AI-användningen följer planen eller krediterna hos den agent du ansluter. Det är alltså din plan hos Claude som räknas. Framers MCP-server är gratis under förhandsperioden."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kan Claude Code publicera min Framer-sajt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja, om du uttryckligen ber om det. Annars ligger ändringarna kvar i projektet tills någon publicerar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Måste Framer vara öppet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nej. Agenten arbetar i projektet även när editorn är stängd. Öppna Framer när du ska granska resultatet."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="post35">
+
+  <!-- NAVIGATION -->
+  <nav data-twostep-nav data-nav-status="not-active" class="twostep-nav">
+    <div data-nav-toggle="close" class="twostep-nav__bg"></div>
+    <div class="twostep-nav__wrap">
+      <div class="twostep-nav__width">
+        <div class="twostep-nav__bar">
+          <div class="twostep-nav__back">
+            <div class="twostep-nav__back-bg"></div>
+          </div>
+          <div class="twostep-nav__top">
+            <a href="/" class="twostep-nav__logo">
+              framer.expert
+            </a>
+            <button data-nav-toggle="toggle" class="twostep-nav__toggle" aria-label="Öppna meny" aria-expanded="false">
+              <div class="twostep-nav__toggle-bar"></div>
+              <div class="twostep-nav__toggle-bar"></div>
+            </button>
+            <div class="twostep-nav__top-line"></div>
+          </div>
+          <div class="twostep-nav__bottom">
+            <div class="twostep-nav__bottom-overflow">
+              <div class="twostep-nav__bottom-inner">
+                <div class="twostep-nav__bottom-row">
+                  <div class="twostep-nav__bottom-col">
+                    <div class="twostep-nav__info">
+                      <ul class="twostep-nav__ul">
+                        <li class="twostep-nav__li">
+                          <a href="/blog/" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-span" data-i18n="nav.blog">Blogg</span></a>
+                        </li>
+                      </ul>
+                      <ul class="twostep-nav__ul is--small">
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=getting-started" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.getting-started">Kom igång</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=comparison" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.comparison">Jämförelse</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=tips" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.tips">Tips</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=seo" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.seo">SEO</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=cms" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.cms">CMS</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="https://www.framer.com" target="_blank" rel="noopener" class="twostep-nav__link"><span class="twostep-nav__link-eyebrow">Framer.com</span></a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- BREADCRUMBS -->
+  <div class="breadcrumbs container">
+    <ol class="breadcrumbs__list">
+      <li><a href="/" data-i18n="nav.home">Hem</a></li>
+      <li><a href="/blog/" data-i18n="nav.blog">Blogg</a></li>
+      <li><span aria-current="page">Koppla Claude Code till Framer (2026): Steg för steg med Framer MCP</span></li>
+    </ol>
+  </div>
+
+  <!-- ARTICLE -->
+  <article class="container">
+    <header class="blog-post__header">
+      <div class="blog-post__meta">
+        <span class="blog-post__category">Tips</span>
+        <time datetime="2026-12-26">26 december 2026</time>
+        <span>5 min läsning</span>
+      </div>
+      <h1 class="blog-post__title">Koppla Claude Code till Framer (2026): Steg för steg med Framer MCP</h1>
+      <p class="blog-post__intro">Med Framers officiella MCP-server kan Claude Code arbeta direkt i dina Framer-projekt. Kopplingen tar några minuter. Det som kräver eftertanke är vad du låter agenten ändra, särskilt i en sajt som redan har besökare.</p>
+    </header>
+
+    <div class="blog-post__content">
+      <h2>Vad kopplingen ger dig</h2>
+      <p>Med Framer MCP kan Claude Code läsa och ändra dina Framer-projekt direkt, utan att du klistrar in något för hand. MCP är ett öppet protokoll som låter AI-verktyg använda andra tjänster, och Framer driver en egen officiell server för det.</p>
+      <p>Claude kan skapa sidor, ändra layouten på desktop, tablet och phone, fylla CMS-samlingar och granska rubriker, metadata och alt-texter. Den återanvänder projektets stilar och komponenter om du ber om det, och allt den gör går att redigera på canvasen efteråt.</p>
+      <p>Framer har också en egen AI-agent i editorn, som vi beskriver i <a href="/framer-ai.html">översikten över Framers AI</a>. De två passar för olika saker:</p>
+      <div class="blog-post__table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Claude Code via Framer MCP</th><th scope="col">Framers inbyggda agent</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Var du arbetar</th><td>I terminalen, editorn kan vara stängd</td><td>I Framer, bredvid canvasen</td></tr>
+            <tr><th scope="row">Vad den kommer åt</th><td>Framer plus dina filer, skript och andra anslutna tjänster</td><td>Framer-projektet, det du bifogar och de tjänster du kopplat i Framer</td></tr>
+            <tr><th scope="row">Vad som förbrukas</th><td>Din plan hos Claude</td><td>Framers AI-krediter</td></tr>
+            <tr><th scope="row">Passar bäst för</th><td>Import, massändringar, granskningar</td><td>Design och justeringar där du vill se resultatet direkt</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Så kopplar du Claude Code till Framer</h2>
+      <p>Du behöver Claude Code installerat och ett Framer-konto med tillgång till projektet. Kör sedan kommandona i terminalen i den här ordningen:</p>
+      <ul>
+        <li><strong>Lägg till servern:</strong> <code>claude mcp add --transport http --scope user framer https://mcp.framer.com/mcp</code> (<code>--scope user</code> gör att Framer finns i alla dina Claude Code-projekt)</li>
+        <li><strong>Logga in:</strong> <code>claude mcp login framer</code>. Webbläsaren öppnas och du godkänner åtkomsten. Stäng fönstret när det står "Authentication complete".</li>
+        <li><strong>Kontrollera:</strong> <code>claude mcp list</code>. Framer ska visas som anslutet.</li>
+        <li><strong>Starta om:</strong> öppna en ny Claude Code-session så att verktygen läses in.</li>
+      </ul>
+      <p>Använder du Claude-appen i stället för terminalen installerar du Framer från <a href="https://claude.ai/directory/framer" target="_blank" rel="noopener">Claude Directory</a> och väljer <strong>Connect to Claude</strong>.</p>
+      <aside class="blog-post__factbox">
+        <h3>Har du följt en äldre guide?</h3>
+        <p>Framer har stängt sitt lokala kommandoradsverktyg <code>@framer/agent</code>, enligt <a href="https://www.npmjs.com/package/@framer/agent" target="_blank" rel="noopener">paketets sida på npm</a>. Instruktioner som bygger på det fungerar inte längre. Använd MCP-servern i stället.</p>
+      </aside>
+      <h2>Codex, Cursor och andra verktyg</h2>
+      <p>Samma server fungerar i andra AI-verktyg, så länge de stöder Streamable HTTP och inloggning med OAuth.</p>
+      <ul>
+        <li><strong>Codex:</strong> kör <code>codex mcp add framer --url https://mcp.framer.com/mcp</code>, logga in och kontrollera med <code>codex mcp list</code>.</li>
+        <li><strong>Cursor:</strong> välj <strong>Add to Cursor</strong> i Cursor Marketplace, eller lägg till en server för hand med namnet <code>framer</code>, typen Streamable HTTP och adressen ovan.</li>
+      </ul>
+      <p>Framer har fler guider, bland annat för VS Code och Windsurf, i <a href="https://www.framer.com/help/articles/getting-started-with-framer-mcp/" target="_blank" rel="noopener">hjälpartikeln om att komma igång med Framer MCP</a>.</p>
+      <h2>Börja med uppgifter som bara läser</h2>
+      <p>Låt första uppdraget vara något som inte ändrar projektet. Då ser du att kopplingen fungerar och att rätt projekt öppnas. Skicka alltid med hela projektlänken, eftersom projektets namn inte räcker.</p>
+      <ul>
+        <li><em>Lista CMS-samlingarna i det här projektet och vilka fält de har: [projektlänk]. Ändra ingenting.</em></li>
+        <li><em>Gå igenom alla sidor och lista dem som saknar titel, beskrivning eller H1. Ändra ingenting.</em></li>
+        <li><em>Hitta bilder utan alt-text på startsidan och föreslå texter på svenska. Vänta med att lägga in dem.</em></li>
+      </ul>
+      <p>Gå sedan vidare till en liten ändring som är lätt att kontrollera:</p>
+      <ul>
+        <li><em>Skapa en branch som heter metadata. Lägg in titlarna och beskrivningarna vi kom överens om, bara på de tre sidorna i listan. Publicera inte.</em></li>
+      </ul>
+      <p>Den stora vinsten kommer när uppgiften är lång och enformig, som att föra över hundra artiklar från ett kalkylark till CMS:et. Bygg samlingen först, importera två eller tre poster och granska dem innan resten körs. Hur du planerar fälten går vi igenom i <a href="/blog/framer-cms-i-praktiken.html">Framer CMS i praktiken</a>.</p>
+      <h2>Arbeta säkert i en sajt som är live</h2>
+      <p>Agenten har samma behörighet som kontot du loggade in med. Kan du ändra startsidan kan den också göra det. Fem vanor minskar risken:</p>
+      <ul>
+        <li><strong>Arbeta på en branch.</strong> Be om det uttryckligen i prompten och kontrollera i Framer att ändringarna hamnade där. Framer listar branches i Pro, inte i Basic.</li>
+        <li><strong>Avgränsa uppdraget.</strong> Skriv vilken sida eller samling som får ändras och att resten ska lämnas orört.</li>
+        <li><strong>Dölj i stället för att radera.</strong> Ett dolt lager går att ta fram igen. Be om en lista innan något tas bort.</li>
+        <li><strong>Var försiktig med delade komponenter.</strong> En ändring i menyn eller en knapp syns överallt där komponenten används.</li>
+        <li><strong>Publicera själv.</strong> Agenten kan publicera om du ber om det. Behåll det steget tills du har granskat alla brytpunkter.</li>
+      </ul>
+      <p>Har du Basic och saknar branches kan du testa större ändringar i en kopia av projektet först.</p>
+      <h2>Om det inte fungerar</h2>
+      <p>De flesta fel sitter i inloggningen eller i länken. Kontrollera i den här ordningen:</p>
+      <ul>
+        <li><strong>Framer visas inte som anslutet.</strong> Se över adressen tecken för tecken och kör inloggningen igen.</li>
+        <li><strong>Du stängde webbläsaren för tidigt.</strong> Kör <code>claude mcp login framer</code> en gång till.</li>
+        <li><strong>Agenten hittar inte projektet.</strong> Ge den hela projektlänken och kontrollera att du loggade in med ett konto som har tillgång.</li>
+        <li><strong>Kopplingen stoppas på jobbet.</strong> Din organisation kan kräva att en administratör godkänner MCP-anslutningar.</li>
+      </ul>
+      <h2>Vad det kostar</h2>
+      <p>Framers MCP-server är märkt som förhandsversion och är gratis under den perioden, enligt prissidan i december 2026. AI-användningen räknas mot din plan hos det verktyg du kör, alltså Claude om du använder Claude Code.</p>
+      <p>Villkoren kan ändras när förhandsperioden är slut. Kontrollera prissidan innan du bygger in kopplingen i ett arbetsflöde som en kund betalar för.</p>
+      <h2>Vanliga frågor</h2>
+      <h3>Behöver jag kunna koda för att koppla Claude Code till Framer?</h3>
+      <p>Nej, men du behöver kunna klistra in kommandon i en terminal. Vill du slippa terminalen kan du ansluta Framer i Claude-appen via Claude Directory.</p>
+      <h3>Drar Claude Code Framers AI-krediter?</h3>
+      <p>Framer skriver att AI-användningen följer planen eller krediterna hos den agent du ansluter. Det är alltså din plan hos Claude som räknas. Framers MCP-server är gratis under förhandsperioden.</p>
+      <h3>Kan Claude Code publicera min Framer-sajt?</h3>
+      <p>Ja, om du uttryckligen ber om det. Annars ligger ändringarna kvar i projektet tills någon publicerar.</p>
+      <h3>Måste Framer vara öppet?</h3>
+      <p>Nej. Agenten arbetar i projektet även när editorn är stängd. Öppna Framer när du ska granska resultatet.</p>
+      <h2>Sammanfattning</h2>
+      <p>Tre kommandon räcker för att koppla Claude Code till Framer: lägg till servern, logga in och kontrollera anslutningen. Börja med en granskning som inte ändrar något, arbeta sedan på en branch med ett tydligt avgränsat uppdrag och publicera själv. Nästa steg är att bli bättre på själva instruktionerna, och det går vi igenom i <a href="/blog/framer-agent-prompter.html">guiden om att skriva prompter till Framers agent</a>.</p>
+    </div>
+
+    <!-- Related Articles -->
+    <aside class="blog-post__related">
+      <h2 class="blog-post__related-title" data-i18n="post.related">Relaterade artiklar</h2>
+      <div class="blog-post__related-grid">
+        <a href="/framer-ai.html" class="card">
+          <div class="card__image">
+            <img src="../assets/thumb-framer-ai.svg" alt="Framer AI och agenter (2026): Vad de kan och hur du använder dem" loading="lazy">
+          </div>
+          <p class="card__text"><strong>Framer AI och agenter (2026): Vad de kan och hur du använder dem</strong> — <span>Framers agent bygger sidor, fyller CMS:et och översätter. Här går vi igenom vad den klarar, vad du måste granska och hur du arbetar säkert med branches.</span></p>
+        </a>
+        <a href="/blog/framer-agent-prompter.html" class="card">
+          <div class="card__image">
+            <img src="../assets/thumb-framer-prompter.svg" alt="Prompter för Framer AI (2026): Så får du agenten att bygga rätt" loading="lazy">
+          </div>
+          <p class="card__text"><strong>Prompter för Framer AI (2026): Så får du agenten att bygga rätt</strong> — <span>En mall att kopiera, fem färdiga exempel och vanorna som ger färre omtag och sparar krediter.</span></p>
+        </a>
+      </div>
+    </aside>
+  </article>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__left">&copy; <span data-current-year>2026</span> FramerExpert.se</span>
+      <div class="footer__links">
+        <button class="lang-toggle" id="langToggle" aria-label="Byt språk">
+          <span class="lang-toggle__option is-active" data-lang="sv">SV</span>
+          <span class="lang-toggle__divider">/</span>
+          <span class="lang-toggle__option" data-lang="en">EN</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/CustomEase.min.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/init.js"></script>
+</body>
+</html>

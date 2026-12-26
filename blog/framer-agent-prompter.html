@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#27272A">
+  <meta name="color-scheme" content="dark">
+  <title>Prompter för Framer AI (2026): Mall och exempel</title>
+  <meta name="description" content="Så skriver du prompter till Framers AI-agent. En mall att kopiera, vaga prompter jämförda med tydliga, fem färdiga exempel och tips som sparar krediter.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Prompter för Framer AI (2026): Så får du agenten att bygga rätt">
+  <meta property="og:description" content="En mall att kopiera, fem färdiga exempel och vanorna som ger färre omtag och sparar krediter.">
+  <meta property="og:url" content="https://framerexpert.se/blog/framer-agent-prompter.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:site_name" content="FramerExpert.se">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta property="article:author" content="FramerExpert">
+  <meta property="og:image" content="https://framerexpert.se/assets/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://framerexpert.se/assets/og-default.png">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://framerexpert.se/blog/framer-agent-prompter.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.17/dist/lenis.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/animations.css">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://framerexpert.se/#organization",
+        "name": "FramerExpert.se",
+        "alternateName": "FramerExpert",
+        "url": "https://framerexpert.se/",
+        "description": "Svensk kunskapskälla med guider, tips och expertkunskap om Framer-plattformen.",
+        "foundingDate": "2026-04",
+        "inLanguage": "sv",
+        "areaServed": { "@type": "Country", "name": "Sverige" },
+        "knowsAbout": [
+          "Framer",
+          "Framer CMS",
+          "webbdesign",
+          "teknisk SEO",
+          "Core Web Vitals",
+          "migrering från WordPress till Framer",
+          "Framer-mallar"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://framerexpert.se/#website",
+        "url": "https://framerexpert.se/",
+        "name": "FramerExpert.se",
+        "description": "Sveriges kunskapskälla för Framer. Guider, tips och expertkunskap.",
+        "inLanguage": "sv",
+        "publisher": { "@id": "https://framerexpert.se/#organization" }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://framerexpert.se/blog/framer-agent-prompter.html#article",
+    "headline": "Prompter för Framer AI (2026): Så får du agenten att bygga rätt",
+    "description": "En mall att kopiera, fem färdiga exempel och vanorna som ger färre omtag och sparar krediter.",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "author": { "@id": "https://framerexpert.se/#organization" },
+    "publisher": { "@id": "https://framerexpert.se/#organization" },
+    "isPartOf": { "@id": "https://framerexpert.se/#website" },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://framerexpert.se/blog/framer-agent-prompter.html" },
+    "image": "https://framerexpert.se/assets/og-default.png",
+    "inLanguage": "sv"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Hem", "item": "https://framerexpert.se/" },
+      { "@type": "ListItem", "position": 2, "name": "Blogg", "item": "https://framerexpert.se/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Prompter för Framer AI (2026): Så får du agenten att bygga rätt" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Kan jag skriva prompter på svenska till Framers agent?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja, det går bra att skriva på svenska. Behåll Framers engelska namn på funktioner, som desktop, tablet, phone och Skills, så att det inte råder tvekan om vad du menar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hur lång ska en prompt vara?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Så lång som besluten kräver. Två till fem meningar räcker ofta för en sektion. Färdiga texter får gärna vara längre, eftersom agenten då slipper hitta på innehåll."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Vad är en Skill i Framer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En Skill är en sparad instruktion som agenten kan återanvända, till exempel regler för designsystem eller tonläge. Du kör den i chatten med ett kommando."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Vad gör jag om agenten ändrar fel sak?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Markera rätt sektion på canvasen och skriv vad som ska lämnas orört innan du försöker igen. Gör större ändringar på en branch, så påverkas inte huvudversionen."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="post36">
+
+  <!-- NAVIGATION -->
+  <nav data-twostep-nav data-nav-status="not-active" class="twostep-nav">
+    <div data-nav-toggle="close" class="twostep-nav__bg"></div>
+    <div class="twostep-nav__wrap">
+      <div class="twostep-nav__width">
+        <div class="twostep-nav__bar">
+          <div class="twostep-nav__back">
+            <div class="twostep-nav__back-bg"></div>
+          </div>
+          <div class="twostep-nav__top">
+            <a href="/" class="twostep-nav__logo">
+              framer.expert
+            </a>
+            <button data-nav-toggle="toggle" class="twostep-nav__toggle" aria-label="Öppna meny" aria-expanded="false">
+              <div class="twostep-nav__toggle-bar"></div>
+              <div class="twostep-nav__toggle-bar"></div>
+            </button>
+            <div class="twostep-nav__top-line"></div>
+          </div>
+          <div class="twostep-nav__bottom">
+            <div class="twostep-nav__bottom-overflow">
+              <div class="twostep-nav__bottom-inner">
+                <div class="twostep-nav__bottom-row">
+                  <div class="twostep-nav__bottom-col">
+                    <div class="twostep-nav__info">
+                      <ul class="twostep-nav__ul">
+                        <li class="twostep-nav__li">
+                          <a href="/blog/" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-span" data-i18n="nav.blog">Blogg</span></a>
+                        </li>
+                      </ul>
+                      <ul class="twostep-nav__ul is--small">
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=getting-started" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.getting-started">Kom igång</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=comparison" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.comparison">Jämförelse</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=tips" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.tips">Tips</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=seo" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.seo">SEO</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="/blog/?category=cms" class="twostep-nav__link" data-nav-toggle="close"><span class="twostep-nav__link-eyebrow" data-i18n="blog.filter.cms">CMS</span></a>
+                        </li>
+                        <li class="twostep-nav__li">
+                          <a href="https://www.framer.com" target="_blank" rel="noopener" class="twostep-nav__link"><span class="twostep-nav__link-eyebrow">Framer.com</span></a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- BREADCRUMBS -->
+  <div class="breadcrumbs container">
+    <ol class="breadcrumbs__list">
+      <li><a href="/" data-i18n="nav.home">Hem</a></li>
+      <li><a href="/blog/" data-i18n="nav.blog">Blogg</a></li>
+      <li><span aria-current="page">Prompter för Framer AI (2026): Så får du agenten att bygga rätt</span></li>
+    </ol>
+  </div>
+
+  <!-- ARTICLE -->
+  <article class="container">
+    <header class="blog-post__header">
+      <div class="blog-post__meta">
+        <span class="blog-post__category">Tips</span>
+        <time datetime="2026-12-26">26 december 2026</time>
+        <span>6 min läsning</span>
+      </div>
+      <h1 class="blog-post__title">Prompter för Framer AI (2026): Så får du agenten att bygga rätt</h1>
+      <p class="blog-post__intro">Framers AI-agent bygger det du ber om, och gissar resten. Den här guiden visar hur du skriver instruktioner som lämnar mindre åt gissningar, med en mall och färdiga prompter på svenska.</p>
+    </header>
+
+    <div class="blog-post__content">
+      <h2>Vad en bra prompt innehåller</h2>
+      <p>En bra prompt säger vad som ska byggas, vad det ska innehålla, hur det ska se ut och vad som inte får ändras. Agenten fyller i allt du utelämnar med egna gissningar, och det är gissningarna som brukar kosta en extra runda.</p>
+      <aside class="blog-post__factbox">
+        <h3>Mall att kopiera</h3>
+        <ul>
+          <li><strong>Vad:</strong> vilken sektion eller vilket element det gäller</li>
+          <li><strong>Innehåll:</strong> färdiga texter, antal kort eller frågor</li>
+          <li><strong>Layout:</strong> kolumner, ordning och justering</li>
+          <li><strong>Stil:</strong> vilka av projektets stilar och komponenter som ska användas</li>
+          <li><strong>Rör inte:</strong> det som ska vara kvar som det är</li>
+          <li><strong>Klart när:</strong> det du tänker kontrollera</li>
+        </ul>
+      </aside>
+      <p>Du behöver inte fylla i alla sex varje gång. För en liten ändring räcker ofta <em>vad</em> och <em>rör inte</em>.</p>
+      <h2>Bygg en sektion i taget</h2>
+      <p>Framer rekommenderar att du börjar med en sektion i stället för en hel sida. En sektion är lättare att granska, och ett missförstånd hinner inte sprida sig till resten av sidan.</p>
+      <p>Agenten finns under <strong>Agent</strong> i panelen till höger. Markera sektionen på canvasen innan du skriver nästa prompt, så håller sig agenten till det markerade området. Starta en ny chatt när du byter uppgift.</p>
+      <h2>Från vag till tydlig prompt</h2>
+      <p>Skillnaden är sällan längden. Den tydliga versionen innehåller beslut som den vaga lämnar över till agenten.</p>
+      <div class="blog-post__table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Vag prompt</th><th scope="col">Tydligare prompt</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Gör en snygg hero</th><td>Skapa en mörk hero med centrerad rubrik, två rader grå stödtext och en primär knapp. Använd projektets textstilar.</td></tr>
+            <tr><th scope="row">Lägg till priser</th><td>Lägg till tre priskort i en rad: Bas, Plus och Premium. Fyra punkter per kort. Markera Plus som mest valt.</td></tr>
+            <tr><th scope="row">Fixa mobilen</th><td>Lägg priskorten under varandra på phone och ge knapparna full bredd. Ändra inget på desktop eller tablet.</td></tr>
+            <tr><th scope="row">Förbättra texten</th><td>Korta ingressen till högst två meningar. Behåll produktnamn, priser och länkar exakt som de är.</td></tr>
+            <tr><th scope="row">Lägg till animation</th><td>Låt korten tona in en gång när de syns. Använd samma tid och easing som i sektionen ovanför.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Visa i stället för att beskriva</h2>
+      <p>En referens säger mer än en rad adjektiv. Agenten tar emot skärmdumpar, wireframes och handritade skisser, och Framer råder dig att bifoga riktiga logotyper och produktbilder i stället för att låta den hitta på platshållare.</p>
+      <p>Vill du återskapa en interaktion bifogar du både en skärmdump och en länk till en sida där den finns. Bilden visar utseendet, och länken ger sammanhang om rörelsen.</p>
+      <p>Med <code>@</code> pekar du på sidor, CMS-samlingar, stilar och tillgångar i projektet:</p>
+      <p><em>Skapa en sektion med tre kundcase från @Case. Följ kortens stil på @Tjänster, med samma avstånd och hörnradie. Skapa inga nya färger.</em></p>
+      <h2>Skriv vad agenten inte får röra</h2>
+      <p>Gränsen är den del av prompten som flest glömmer. En mening räcker ofta:</p>
+      <p><em>Ändra bara den markerade sektionen. Behåll texter, länkar, CMS-kopplingar och komponenter som de är.</em></p>
+      <p>Det är särskilt viktigt för CMS-innehåll. Om agenten ersätter ett kopplat fält med vanlig text ser sidan rätt ut, men den slutar uppdateras när någon ändrar i CMS:et.</p>
+      <h2>Spara återkommande regler som Skills</h2>
+      <p>Skriver du samma regler om och om igen ska de ligga i en Skill. Det är en sparad instruktion med namn, beskrivning och innehåll, som du kör i chatten med ett kommando, till exempel <code>/design-system</code>.</p>
+      <p>Framers råd för Skills går att sammanfatta så här:</p>
+      <ul>
+        <li>Skriv <strong>must</strong> för krav, <strong>prefer</strong> för förstahandsval och <strong>can</strong> där agenten får välja.</li>
+        <li>Håll dig till en regel per punkt och ett jobb per Skill.</li>
+        <li>Skriv vad som ska lämnas orört och hur agenten ska kontrollera sitt arbete.</li>
+        <li>Testa på minst två riktiga uppgifter innan du litar på den.</li>
+      </ul>
+      <p>En första Skill kan vara så här kort: <em>Använd alltid projektets text- och färgstilar. Skapa en ny komponent bara om ingen befintlig passar. Kontrollera desktop, tablet och phone innan du är klar.</em></p>
+      <h2>Välj modell efter uppgift</h2>
+      <p>Framers agent låter dig välja mellan modeller från bland annat OpenAI och Anthropic. Framer beskriver till exempel GPT 6 Luna som lämplig för rutinmässiga innehållsändringar, Sonnet 5 för layout och vardagliga ändringar och Fable 5 för kodkomponenter och detaljerade effekter. Listan ändras ofta, så utgå från det som står i modellväljaren.</p>
+      <p>Två inställningar till påverkar resultatet. <strong>Reasoning</strong> styr hur mycket modellen planerar innan den bygger: låg nivå räcker för små ändringar, högre passar när flera ändringar hänger ihop. <strong>Fast Mode</strong> ger snabbare svar men kan dra mer krediter.</p>
+      <h2>Fem prompter för vanliga jobb</h2>
+      <p>Byt ut detaljerna mot dina egna.</p>
+      <h3>FAQ-sektion</h3>
+      <p><em>Skapa en FAQ-sektion under priserna med de sex frågor och svar jag klistrar in nedan. En fråga per rad, svaret öppnas vid klick. Använd rubrikstilen från sektionen ovanför. Skriv inte om svaren.</em></p>
+      <h3>Mobilanpassning</h3>
+      <p><em>Granska sidan på phone. Lista text som klipps, element som går utanför skärmen och knappar som är svåra att träffa. Rätta dem utan att ändra desktop.</em></p>
+      <h3>Titlar och beskrivningar</h3>
+      <p><em>Föreslå titel på högst 60 tecken och beskrivning på högst 155 tecken för varje sida. Visa förslagen i en lista först. Ändra ingenting förrän jag har godkänt dem.</em></p>
+      <h3>Texter i CMS:et</h3>
+      <p><em>Gå igenom posterna i @Nyheter och lista dem som saknar ingress. Föreslå en ingress på två meningar per post, bara utifrån det som står i artikeln.</em></p>
+      <h3>Länkgranskning</h3>
+      <p><em>Kontrollera alla länkar i menyn, sidfoten och knapparna. Lista de som saknar mål eller leder fel. Rätta inget ännu.</em></p>
+      <p>Tre av fem ber om en lista före ändringen. Det kostar ett extra steg men gör att du kan säga nej innan något har hänt på canvasen.</p>
+      <h2>Håll nere krediterna</h2>
+      <p>Varje prompt drar olika mycket beroende på modell, sammanhang och hur stort jobbet är. Basic ger 1 000 AI-krediter i månaden och Pro 3 000, och oanvända krediter följer inte med till nästa period.</p>
+      <p>Du sparar mest på att slippa göra om. Markera det du vill ändra, skriv vad som ska vara orört, byt chatt när du byter uppgift och granska resultatet innan du ber om nästa sak. Är det en enda marginal som är fel går det oftast fortare att ändra den själv.</p>
+      <p>Har du en stor och upprepad uppgift kan det passa bättre att <a href="/blog/framer-claude-code.html">styra Framer från Claude Code</a>, där användningen räknas mot din plan hos Claude i stället.</p>
+      <h2>Granska innan du publicerar</h2>
+      <p>Titta på varje brytpunkt, klicka på alla länkar och läs texterna ord för ord. Agenten kan skriva saker om ditt företag som låter rimliga men inte stämmer. Kontrollera också rubrikordning och kontrast. Vår <a href="/framer-tillganglighet.html">guide om tillgänglighet i Framer</a> visar vad du behöver testa för hand.</p>
+      <h2>Vanliga frågor</h2>
+      <h3>Kan jag skriva prompter på svenska till Framers agent?</h3>
+      <p>Ja, det går bra att skriva på svenska. Behåll Framers engelska namn på funktioner, som desktop, tablet, phone och Skills, så att det inte råder tvekan om vad du menar.</p>
+      <h3>Hur lång ska en prompt vara?</h3>
+      <p>Så lång som besluten kräver. Två till fem meningar räcker ofta för en sektion. Färdiga texter får gärna vara längre, eftersom agenten då slipper hitta på innehåll.</p>
+      <h3>Vad är en Skill i Framer?</h3>
+      <p>En Skill är en sparad instruktion som agenten kan återanvända, till exempel regler för designsystem eller tonläge. Du kör den i chatten med ett kommando.</p>
+      <h3>Vad gör jag om agenten ändrar fel sak?</h3>
+      <p>Markera rätt sektion på canvasen och skriv vad som ska lämnas orört innan du försöker igen. Gör större ändringar på en branch, så påverkas inte huvudversionen.</p>
+      <h2>Sammanfattning</h2>
+      <p>Ge agenten en sektion i taget, färdigt innehåll och en tydlig gräns för vad som ska lämnas orört. Använd referenser när utseendet är viktigt och spara regler du upprepar som Skills. Vill du veta mer om vad agenten klarar i stort börjar du med <a href="/framer-ai.html">översikten över Framers AI</a>, och Framers egna råd finns i <a href="https://www.framer.com/help/articles/how-to-use-agents/" target="_blank" rel="noopener">hjälpartikeln om agenten</a>.</p>
+    </div>
+
+    <!-- Related Articles -->
+    <aside class="blog-post__related">
+      <h2 class="blog-post__related-title" data-i18n="post.related">Relaterade artiklar</h2>
+      <div class="blog-post__related-grid">
+        <a href="/framer-ai.html" class="card">
+          <div class="card__image">
+            <img src="../assets/thumb-framer-ai.svg" alt="Framer AI och agenter (2026): Vad de kan och hur du använder dem" loading="lazy">
+          </div>
+          <p class="card__text"><strong>Framer AI och agenter (2026): Vad de kan och hur du använder dem</strong> — <span>Framers agent bygger sidor, fyller CMS:et och översätter. Här går vi igenom vad den klarar, vad du måste granska och hur du arbetar säkert med branches.</span></p>
+        </a>
+        <a href="/blog/framer-claude-code.html" class="card">
+          <div class="card__image">
+            <img src="../assets/thumb-framer-claude-code.svg" alt="Koppla Claude Code till Framer (2026): Steg för steg med Framer MCP" loading="lazy">
+          </div>
+          <p class="card__text"><strong>Koppla Claude Code till Framer (2026): Steg för steg med Framer MCP</strong> — <span>Tre kommandon, en säker första uppgift och reglerna som skyddar en sajt som redan är live.</span></p>
+        </a>
+      </div>
+    </aside>
+  </article>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__left">&copy; <span data-current-year>2026</span> FramerExpert.se</span>
+      <div class="footer__links">
+        <button class="lang-toggle" id="langToggle" aria-label="Byt språk">
+          <span class="lang-toggle__option is-active" data-lang="sv">SV</span>
+          <span class="lang-toggle__divider">/</span>
+          <span class="lang-toggle__option" data-lang="en">EN</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/CustomEase.min.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/init.js"></script>
+</body>
+</html>

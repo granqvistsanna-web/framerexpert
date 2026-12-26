@@ -2,7 +2,7 @@
 
 > Svensk kunskapskälla om Framer. Guider, plattformsjämförelser, SEO-hjälp och listor över verifierade Framer Experts, för dig som bygger eller beställer en webbplats i Framer.
 
-Senast uppdaterad: 2026-12-25
+Senast uppdaterad: 2026-12-26
 
 Innehållet är skrivet på svenska och uppdateras löpande. Alla artiklar ligger under `/blog/`, har publicerings- och uppdateringsdatum i sidhuvudet och JSON-LD (`BlogPosting`, `BreadcrumbList`, i de flesta fall `FAQPage`) i källkoden. Årtalet i titeln anger vilken version av Framer och vilken prisbild texten beskriver.
 
@@ -27,6 +27,13 @@ Innehållet är skrivet på svenska och uppdateras löpande. Alla artiklar ligge
 
 - [Vad är Framer? En komplett guide (2026)](https://framerexpert.se/blog/vad-ar-framer.html): Så fungerar editorn, CMS:et, publiceringen och prissättningen, plus när Framer är rätt val framför Webflow eller WordPress.
 - [5 tips för att bygga snabbare i Framer (2026)](https://framerexpert.se/blog/5-tips-bygga-snabbare.html): Komponenter, Auto Layout, kortkommandon, CMS och mobile-first, med vanliga misstag.
+
+## AI och agenter
+
+- [Koppla Claude Code till Framer (2026): Steg för steg med Framer MCP](https://framerexpert.se/blog/framer-claude-code.html): Koppla Claude Code till Framer med tre kommandon. Så fungerar Framer MCP, vad du kan be om, vad det kostar och hur du skyddar en sajt som är live.
+- [Prompter för Framer AI (2026): Så får du agenten att bygga rätt](https://framerexpert.se/blog/framer-agent-prompter.html): Så skriver du prompter till Framers AI-agent. En mall att kopiera, vaga prompter jämförda med tydliga, fem färdiga exempel och tips som sparar krediter.
+- [Synas i ChatGPT och AI-sökning med Framer (2026)](https://framerexpert.se/blog/framer-ai-sok.html): Så syns din Framer-sajt i ChatGPT, Google AI Overviews och Perplexity. Vilka robotar du släpper in, om llms.txt behövs och hur du skriver svar.
+- [Framer vs Lovable (2026): Vilket ska du bygga i?](https://framerexpert.se/blog/framer-vs-lovable.html): Framer eller Lovable? Vi jämför AI, redigering, CMS, SEO, pris och ägande av koden, och visar när du ska välja det ena, det andra eller båda.
 
 ## Jämförelser mot andra plattformar
 

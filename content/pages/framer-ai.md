@@ -2,7 +2,7 @@
 slug: framer-ai
 page_id: guideAi
 date: 2026-09-30
-date_modified: 2026-09-30
+date_modified: 2026-12-26
 date_display: 30 september 2026
 thumbnail: thumb-framer-ai.svg
 og_image: og-default.png
@@ -17,11 +17,11 @@ faqs:
   - q: Vad är Framer Agents?
     a: Framer Agents är den AI som sedan Framer 3.0 i juni 2026 är inbyggd i Framers editor. Agenten öppnas från panelen till höger och kan skapa och ändra sidor, sektioner, stilar, animationer, CMS-innehåll, SEO-inställningar och kodkomponenter i samma projekt som du själv redigerar. Resultatet är vanliga, redigerbara Framer-lager.
   - q: Finns Wireframer och Workshop kvar i Framer?
-    a: Framers egna sidor beskriver inte längre Wireframer som en egen funktion, och sidgenerering sköts nu av agenten. Workshop, pluginet som skapade kodkomponenter från en beskrivning, markeras i Framer Marketplace som på väg att avvecklas till förmån för Agents. Kodkomponenter byggs i stället genom att du ber agenten om dem.
+    a: Framers egna sidor beskriver inte längre Wireframer som en egen funktion, och sidgenerering sköts nu av agenten. Workshop, pluginet som skapade kodkomponenter från en beskrivning, har ersatts av Agents, och dess sida i Framer Marketplace gick inte att öppna när vi kontrollerade i december 2026. Kodkomponenter bygger du i stället genom att du ber agenten om dem.
   - q: Kostar Framers AI något extra?
-    a: Agenten och andra AI-funktioner drar AI-krediter från en månatlig pott som följer med projektens abonnemang. Hur mycket en uppgift kostar beror på hur stor den är, och en hel sida kostar mer än en textändring. Tar krediterna slut pausas AI-funktionerna tills de förnyas eller tills du köper till fler. Aktuella nivåer finns på Framers prissida.
+    a: En viss mängd ingår. Basic ger 1 000 AI-krediter i månaden och Pro 3 000, och krediterna delas av alla i samma workspace. Gratisplanen har 500 krediter för att testa. En stor uppgift drar mer än en liten. Tar krediterna slut pausas agenten och AI-översättningen tills potten förnyas eller en administratör köper fler. Oanvända krediter sparas inte till nästa period.
   - q: Kan jag använda Claude Code, Codex eller Cursor med Framer?
-    a: Ja. Framer har ett officiellt sätt att koppla externa agenter som Claude Code, Codex i ChatGPT och Cursor till ett projekt. Du godkänner åtkomsten i webbläsaren första gången, och agenten kan därefter läsa och ändra canvas, komponenter, CMS, stilar och lokalisering. Enligt Framer görs ändringarna på en branch så att du kan granska dem innan de når huvudversionen.
+    a: Ja, via Framers officiella MCP-server på https://mcp.framer.com/mcp. Du lägger till servern i ditt AI-verktyg och godkänner åtkomsten med ditt Framer-konto i webbläsaren. Agenten kan därefter arbeta med canvas, komponenter, CMS och lokalisering i de projekt som kontot har tillgång till. Be den arbeta på en branch om du vill granska ändringarna separat.
   - q: Kan Framers AI översätta min sajt?
     a: Ja. Auto Translate i Framers lokalisering översätter nytt och ändrat innehåll på canvasen och i CMS:et till alla aktiverade språk. Översättningarna går att filtrera efter status och redigera för hand, och manuella ändringar går före de automatiska. En modersmålstalare bör ändå läsa igenom viktiga sidor före publicering.
   - q: Behöver jag fortfarande en designer om Framer har AI?
@@ -38,12 +38,12 @@ Skillnaden mot tidigare AI-verktyg är att resultatet inte är en bild eller en 
 
 > ### Kort sagt
 > - **Agenten** finns i panelen till höger i editorn och arbetar på canvasen, i CMS:et och i inställningarna.
-> - **Externa agenter** som Claude Code, Codex och Cursor kan kopplas till ett projekt och göra samma sorts ändringar.
-> - **AI-krediter** styr hur mycket du kan använda. Priser och nivåer finns i vår [genomgång av vad Framer kostar](/blog/framer-pris.html).
+> - **Externa agenter** som Claude Code, Codex och Cursor kopplas via Framers MCP-server och kan göra samma sorts ändringar.
+> - **AI-krediter** styr hur mycket du kan använda den inbyggda agenten. Priser och nivåer finns i vår [genomgång av vad Framer kostar](/blog/framer-pris.html).
 
 ## Vad hände med Wireframer och Workshop?
 
-Båda har i praktiken gått upp i agenten. Wireframer var funktionen som genererade en responsiv sidstruktur från en textbeskrivning, och Workshop var ett plugin som skapade kodkomponenter från en beskrivning i chatten. Framers produktsidor för AI beskriver i dag sidgenerering och kodkomponenter som saker agenten gör, och Workshop markeras i Framer Marketplace som på väg att avvecklas till förmån för Agents.
+Båda har i praktiken gått upp i agenten. Wireframer var funktionen som genererade en responsiv sidstruktur från en textbeskrivning, och Workshop var ett plugin som skapade kodkomponenter från en beskrivning i chatten. Framers produktsidor för AI beskriver i dag sidgenerering och kodkomponenter som saker agenten gör. Workshops sida i Framer Marketplace gick inte att öppna när vi kontrollerade i december 2026. Framers hjälpartikel om krediter nämner fortfarande Workshop-chatten, så du kan stöta på den i projekt där den redan används.
 
 Det du läser i äldre guider om Wireframer och Workshop stämmer alltså i sak, men arbetsflödet ser annorlunda ut. I stället för att öppna ett särskilt verktyg ber du agenten om en sida, en sektion eller en komponent. Vi har inte kunnat verifiera exakt när Wireframer försvann som eget namn i gränssnittet, så räkna med att du kan stöta på det i äldre projekt och kurser.
 
@@ -57,15 +57,25 @@ Några funktioner är värda att känna till:
 
 - **Val av modell.** Agenten låter dig välja mellan flera AI-modeller som är olika bra på olika saker och drar olika mycket krediter. Listan ändras ofta, så kolla hjälpsidan för det aktuella utbudet.
 - **Skills.** Sedan september 2026 kan du spara instruktioner om designsystem, skrivstil eller CMS-flöden som agenten återanvänder. De sparas i projektet och följer med när någon remixar det.
-- **Branches och Changes-panelen.** Större ändringar kan göras på en branch, granskas i Changes-panelen och sedan föras över till huvudversionen med **Apply to main**.
+- **Branches och Changes-panelen.** Större ändringar kan göras på en branch, granskas i Changes-panelen och sedan föras över till huvudversionen med **Apply to main**. Branches ingår i Pro men inte i Basic.
+
+### Vad agenten kostar
+
+Agenten, AI-översättningarna och Workshop-chatten drar AI-krediter. Basic ger 1 000 krediter i månaden och Pro 3 000. Har du flera betalda sajter i samma workspace läggs potterna ihop, så två sajter på Basic ger 2 000. Små hjälpfunktioner, som automatiska lagernamn, drar inga krediter.
+
+När krediterna är slut körs den pågående uppgiften klart, men nya stoppas tills potten förnyas eller någon köper fler. Det är workspace-administratörer som kan köpa tillägget AI Credits. Engångspåfyllning går bara att köpa om ni redan har tillägget. Reglerna finns i [Framers hjälpartikel om AI-krediter](https://www.framer.com/help/articles/how-ai-credits-and-agents-pricing-work/).
 
 ## Externa agenter och MCP
 
-Du kan också styra ett Framer-projekt från en AI som körs utanför Framer. Framer har officiellt stöd för Claude Code, Codex i ChatGPT och Cursor, och anger att det fungerar med andra AI-verktyg som kan köra ett terminalkommando eller anropa ett MCP-verktyg. Första gången agenten ansluter godkänner du åtkomsten i webbläsaren.
+Du kan också styra ett Framer-projekt från en AI som körs utanför Framer. Den officiella vägen är Framer MCP, en server som Framer driver på `https://mcp.framer.com/mcp`. Den fungerar med Claude Code, Codex, Cursor och andra verktyg som stöder fjärranslutna MCP-servrar och inloggning med OAuth. Du godkänner åtkomsten i webbläsaren första gången. Hela uppsättningen finns i [guiden om att koppla Claude Code till Framer](/blog/framer-claude-code.html).
 
-Enligt Framer kan en extern agent läsa och ändra sidor, canvasstruktur, CMS-samlingar, kodkomponenter, färg- och textstilar, filer och lokalisering. Den kommer bara åt projekt du uttryckligen kopplar, inte kontoinställningar eller fakturering, och den arbetar i editorn, inte direkt på den publicerade sajten. Framer skriver också att ändringarna hamnar på en branch så att du kan granska dem. Funktionen beskrivs delvis som beta, och vilka operationer som finns beror på projektet och dina behörigheter.
+Agenten kan arbeta med sidor, komponenter, CMS, lokalisering och de projektinställningar som stöds. Den har samma behörighet som ditt Framer-konto och når alla projekt som kontot har tillgång till. Ändringarna stannar i projektet tills någon publicerar, men agenten kan publicera om du ber om det. Be den därför uttryckligen att arbeta på en branch om du vill granska först.
 
-Innan Framers egen koppling fanns löste många det med MCP-plugins från tredje part i Framer Marketplace. De finns kvar, men de är inte officiella Framer-produkter. Överväg noga vilken åtkomst du ger dem, särskilt i kundprojekt.
+MCP-servern är märkt som förhandsversion och är gratis under den perioden. AI-användningen räknas mot din plan hos det verktyg du ansluter, inte mot Framers AI-krediter.
+
+Framers lokala kommandoradsverktyg, `@framer/agent`, är stängt enligt [paketets sida på npm](https://www.npmjs.com/package/@framer/agent). Följer du en äldre guide som bygger på det behöver du byta till MCP-servern.
+
+Det finns också MCP-plugins från tredje part. De är inte officiella Framer-produkter. Överväg noga vilken åtkomst du ger dem, särskilt i kundprojekt.
 
 Externa agenter passar bäst för uppgifter som är stora, upprepade eller hämtar data från någon annanstans: import och synk av CMS-innehåll, massändringar av text, genomgång av stilar och tekniska granskningar. För den typen av arbete är det ofta en [Framer-utvecklare](/framer-utvecklare.html) som sätter upp flödet första gången.
 
@@ -115,7 +125,7 @@ Agenten är bra på att göra det du ber om, men den vet inte vad sajten ska upp
 Det säkraste sättet att arbeta med agenten är att låta den göra grovjobbet på en branch och att du själv granskar innan något når huvudversionen. Så här ser flödet ut hos oss:
 
 - **Börja med underlaget.** Skriv ner syfte, målgrupp, sidor och tonläge innan du öppnar agenten. Lägg in färg- och textstilar och spara riktlinjerna som en Skill.
-- **Skapa en branch.** Gör större ändringar på en branch med ett tydligt namn, så att den publicerade sajten inte påverkas medan du testar.
+- **Skapa en branch.** Gör större ändringar på en branch med ett tydligt namn, så att huvudversionen inte påverkas medan du testar. Har du Basic, som saknar branches, kan du testa i en kopia av projektet.
 - **Bygg sektion för sektion.** Markera det du vill ändra och ge konkreta instruktioner med referenser. Hela sidor på en gång ger mer att rätta.
 - **Justera för hand.** Det är ofta snabbare att flytta ett element själv än att beskriva flytten i chatten.
 - **Granska i Changes-panelen.** Gå igenom texter, bilder, länkar och varje brytpunkt innan du för över ändringarna.

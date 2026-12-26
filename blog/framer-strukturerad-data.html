@@ -113,7 +113,7 @@
         "name": "Behöver jag strukturerad data om Framer redan lägger till metadata?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Framer lägger till grundläggande meta och Open Graph automatiskt, men inte artikelspecifik strukturerad data som BlogPosting eller FAQPage. Vill du ha rich results som FAQ-dropdowns eller artikelhuvuden lägger du till JSON-LD själv."
+          "text": "Framer lägger till grundläggande meta och Open Graph automatiskt, men inte artikelspecifik strukturerad data som BlogPosting eller FAQPage. Vill du ha med den typen av uppgifter lägger du till JSON-LD själv."
         }
       },
       {
@@ -233,7 +233,7 @@
     <div class="blog-post__content">
       <h2>Vad strukturerad data faktiskt gör</h2>
       <p>Strukturerad data ändrar inte hur sidan ser ut för besökaren. Den lägger till ett osynligt lager, skrivet i formatet JSON-LD, som beskriver innehållet på ett sätt sökmotorer förstår exakt. I stället för att gissa att en text är en artikel med författare och datum får Google det serverat.</p>
-      <p>Belöningen är rich results: FAQ-dropdowns direkt i sökträffen, artikelhuvuden med bild och datum, brödsmulor i stället för en naken URL, stjärnbetyg på produkter. De tar mer plats, sticker ut och får fler klick.</p>
+      <p>Belöningen kan bli rich results: artikelträffar med bild och datum, brödsmulor i stället för en naken URL eller stjärnbetyg på produkter. De tar mer plats i sökresultatet än en vanlig träff. FAQ hör inte längre dit. Google slutade visa utfällbara frågor och svar den 7 maj 2026.</p>
       <p>Framer lägger till grundläggande meta och Open Graph på egen hand, men inte den här typen av sidspecifik markup. Den lägger du till själv, och det är enklare än det låter. Strukturerad data är ett steg i den bredare <a href="/blog/framer-seo-guide.html">Framer SEO-guiden</a> — här går vi på djupet i just den delen.</p>
       <h2>Så lägger du in JSON-LD i Framer</h2>
       <p>Du arbetar i page settings. Öppna sidan, gå till custom code och hitta fältet för sidans <code>&lt;head&gt;</code>. Där klistrar du in ett <code>&lt;script type="application/ld+json"&gt;</code>-block med ditt schema inuti.</p>
@@ -255,13 +255,14 @@
       </ul>
       <p>Håll <code>dateModified</code> uppdaterat när du faktiskt reviderar innehållet. Färskhet är en signal, och ett ärligt datum är bättre än ett påhittat.</p>
       <h2>FAQPage: för frågor och svar</h2>
-      <p><code>FAQPage</code> är det schema som ger snabbast synlig effekt. Har en sida en sektion med frågor och svar kan Google visa dem som utfällbara rader direkt i sökträffen.</p>
-      <p>Strukturen är en lista av <code>Question</code>-objekt, där varje fråga har en <code>acceptedAnswer</code> av typen <code>Answer</code> med själva svarstexten. Två regler avgör om det fungerar:</p>
+      <p><code>FAQPage</code> ger inte längre någon synlig effekt i Google. Tidigare kunde frågor och svar visas som utfällbara rader i sökträffen, men den <a href="https://developers.google.com/search/updates#deprecating-the-faq-rich-result-feature" target="_blank" rel="noopener">7 maj 2026 togs funktionen bort</a>. Har du redan schemat på sajten kan det ligga kvar. Lägg inte tid på att införa det för Googles skull.</p>
+      <p>Frågor och svar på själva sidan kan fortfarande vara värdefulla för besökaren. Skriv dem för läsaren och se schemat som ett frivilligt tillägg.</p>
+      <p>Strukturen är en lista av <code>Question</code>-objekt, där varje fråga har en <code>acceptedAnswer</code> av typen <code>Answer</code> med själva svarstexten. Använder du det gäller två regler:</p>
       <ul>
-        <li>Frågorna och svaren måste <strong>synas på sidan</strong> för besökaren, inte bara i markup. Dold FAQ-markup bryter mot Googles riktlinjer.</li>
+        <li>Frågorna och svaren måste <strong>synas på sidan</strong> för besökaren, inte bara i markup. Markup för dolt innehåll bryter mot Googles riktlinjer.</li>
         <li>Svaren ska vara <strong>äkta svar</strong>, inte länkar eller uppmaningar. Skriv dem så att de är begripliga lösryckta.</li>
       </ul>
-      <p>Just den här sajten använder <code>FAQPage</code> på de flesta artiklar — inklusive den du läser nu.</p>
+      <p>Den här sajten har kvar <code>FAQPage</code> på de flesta artiklar, inklusive den du läser nu. Vi räknar inte med att det syns i Google.</p>
       <h2>BreadcrumbList: för navigering</h2>
       <p><code>BreadcrumbList</code> ersätter den nakna URL:en i sökträffen med en läsbar sökväg, till exempel Hem › Blogg › Strukturerad data. Det ser proffsigare ut och hjälper Google förstå sajtens hierarki.</p>
       <p>Schemat är en ordnad lista av <code>ListItem</code>, var och en med <code>position</code>, <code>name</code> och <code>item</code> (URL). Låt ordningen spegla den faktiska vägen till sidan, och se till att namnen matchar dina riktiga sidtitlar.</p>
@@ -272,10 +273,10 @@
       <p>När grunderna sitter finns fler scheman att lägga till, men bara när de speglar vad sidan faktiskt är:</p>
       <ul>
         <li><code>Product</code> och <code>Review</code> för produkt- och tjänstesidor med betyg</li>
-        <li><code>HowTo</code> för stegvisa guider</li>
         <li><code>LocalBusiness</code> om du har en fysisk verksamhet med adress</li>
         <li><code>VideoObject</code> om video är en central del av sidan</li>
       </ul>
+      <p><code>HowTo</code> finns med i många äldre guider, men Google har slutat visa även det resultatet.</p>
       <p>Undvik att stapla schema för sakens skull. Google straffar irrelevant eller vilseledande strukturerad data, så varje schema du lägger till ska motsvara något som verkligen finns på sidan.</p>
       <h2>Validera innan du publicerar</h2>
       <p>Det här steget hoppar folk över, och det är just där det går fel. Felformaterad JSON-LD visas inte bara inte — den kan få Google att misstro övrig markup på sidan.</p>

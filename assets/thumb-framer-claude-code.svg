@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#323236"/>
+<rect x="90" y="100" width="190" height="180" rx="14" fill="#3F3F46"/>
+<path d="M116 146 L134 162 L116 178" stroke="#F5F5F0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+<rect x="146" y="172" width="60" height="8" rx="4" fill="#F5F5F0" opacity="0.45"/>
+<rect x="116" y="206" width="120" height="8" rx="4" fill="#F5F5F0" opacity="0.22"/>
+<rect x="116" y="230" width="86" height="8" rx="4" fill="#F5F5F0" opacity="0.22"/>
+<path d="M290 190 H310" stroke="#F5F5F0" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+<rect x="320" y="100" width="190" height="180" rx="14" fill="#3F3F46"/>
+<rect x="344" y="126" width="142" height="56" rx="8" fill="#F5F5F0" opacity="0.3"/>
+<rect x="344" y="196" width="65" height="60" rx="8" fill="#F5F5F0" opacity="0.18"/>
+<rect x="421" y="196" width="65" height="60" rx="8" fill="#F5F5F0" opacity="0.18"/>
+<text x="300" y="350" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#F5F5F0" opacity="0.55">Claude Code + Framer</text>
+</svg>

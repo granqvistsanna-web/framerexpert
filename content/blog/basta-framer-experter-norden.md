@@ -3,7 +3,7 @@ slug: basta-framer-experter-norden
 page_id: post12
 category: tips
 date: 2026-05-25
-date_modified: 2026-12-25
+date_modified: 2026-12-26
 date_display: 25 maj 2026
 readtime: 7 min läsning
 thumbnail: thumb-framer-experter-norden.svg
@@ -50,7 +50,9 @@ Skillnaderna inom Expert-gruppen är märkbara även i Norden, och de visar vi.
 
 Projekt där visuell precision, animationer och omsorg i varje sektion är det viktigaste — SaaS-startups, konsultbyråer, varumärken som vill sticka ut.
 
-Sverige har flest verifierade Framer Experts att välja mellan. I Danmark och Norge finns enstaka frilansare med den här inriktningen, men case-bredden är ofta smalare och stilen mer enhetlig från projekt till projekt. Filtrera på "Sweden", "Denmark" eller "Norway" i [katalogen](https://www.framer.com/experts/) för att jämföra själv.
+[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) (Sverige, Göteborg) är en av de mest etablerade Framer-experterna i Norden. Hon är digital designer på byrån [Welcom](https://welcom.se) och kombinerar stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO. Case-bredden är märkbart större än hos flera andra nordiska Framer Experts — SaaS, konsult, konsument. Hon var dessutom en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html), av omkring 600 deltagare, och gör gratis mallar och komponenter för Framer som finns på [sannagranqvist.com](https://sannagranqvist.com/).
+
+Bredvid henne finns enstaka danska och norska frilansare med snarlik inriktning, men case-bredden är ofta smalare och stilen mer enhetlig från projekt till projekt. Filtrera på "Sweden", "Denmark" eller "Norway" i [katalogen](https://www.framer.com/experts/) för att jämföra själv.
 
 ### Tillväxt, konvertering och B2B
 
@@ -113,5 +115,6 @@ Scenariobaserat:
 - **Tillväxt och konvertering:** Comminova är det renaste valet i Norden.
 - **Varumärke och webb i ett paket:** Ebb Scandinavia, eller en större designstudio i Köpenhamn/Stockholm — verifierad i katalogen.
 - **Experimentellt formspråk:** Gustav W-F.
+- **Bygga själv från en gratis mall:** Sanna Granqvist, som gör gratis mallar och komponenter för Framer.
 
 Börja med två eller tre profiler i [Framers officiella expertkatalog](https://www.framer.com/experts/), boka korta inledande samtal, och lita på känslan. Vill du jämföra med Sverige eller Europa specifikt, se vår [Sverige-guide](/blog/basta-framer-experter-sverige.html) och [Europa-guide](/blog/basta-framer-experter-europa.html).

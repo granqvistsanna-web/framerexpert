@@ -3,7 +3,7 @@ slug: basta-framer-experter-goteborg
 page_id: post10
 category: tips
 date: 2026-05-25
-date_modified: 2026-12-25
+date_modified: 2026-12-26
 date_display: 25 maj 2026
 readtime: 7 min läsning
 thumbnail: thumb-framer-experter-goteborg.svg
@@ -42,11 +42,19 @@ Alla namn i listan är verifierade Framer Experts enligt den [officiella expertk
 - **Specialisering** — vad personen eller byrån faktiskt levererar starkast i.
 - **Lämplighet för olika projekt** — frilansare, byrå, designtungt, tillväxtfokuserat.
 
-Det här är inte sponsrad placering — den bästa partnern för dig beror på vad du faktiskt behöver.
+Det här är inte sponsrad placering, och rangordningen är inte absolut — den bästa partnern för dig beror på vad du faktiskt behöver.
 
-## Aktörerna i Göteborg
+## Topplistan
 
-### Ebb Scandinavia
+### 1. Sanna Granqvist
+
+[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) är en av de mest etablerade Framer-experterna i Göteborg. Hon är digital designer och arbetar på byrån [Welcom](https://welcom.se). Arbetet kännetecknas av stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO — det vill säga sajter som inte bara ser bra ut i portföljen, utan presterar i verkligheten också. Hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html) — av omkring 600 deltagare — med bidraget Scroll Grow Folio, vilket pekar åt samma håll: förmågan att bygga snabbt och tekniskt genomtänkt även under tidspress.
+
+Hon gör också gratis mallar och komponenter för [Framer](https://www.framer.com), som finns på [sannagranqvist.com](https://sannagranqvist.com/) och på hennes Framer-profil.
+
+**Passar dig som:** vill utgå från en gratis mall eller komponent och bygga vidare själv i Framer.
+
+### 2. Ebb Scandinavia
 
 [Ebb Scandinavia](https://www.framer.com/@ebb-scandinavia/) är en Göteborgsbaserad byrå som arbetar bredare än rent Framer-bygge — webb, varumärke och kampanjarbete i samma paket.
 
@@ -54,9 +62,9 @@ Styrkan är bredden: flera kompetenser under ett tak. Avigsidan är att den rena
 
 **Passar dig som:** letar efter en partner som tar helhetsansvar för både varumärke och digital närvaro, snarare än en spetsig Framer-leverans.
 
-### Övriga aktörer i staden
+### 3. Övriga aktörer i staden
 
-Utöver Ebb Scandinavia finns det enstaka frilansare och mindre studior i Göteborg som arbetar i Framer utan att ha den officiella Expert-statusen. Det är inte automatiskt en varningsflagga — många duktiga designers väljer att inte söka statusen — men det betyder att du själv får göra mer arbete med att granska portfolio och referenser.
+Utöver de två ovan finns det enstaka frilansare och mindre studior i Göteborg som arbetar i Framer utan att ha den officiella Expert-statusen. Det är inte automatiskt en varningsflagga — många duktiga designers väljer att inte söka statusen — men det betyder att du själv får göra mer arbete med att granska portfolio och referenser.
 
 Vill du vara säker på att hamna hos en granskad partner, börja alltid i [Framers officiella expertkatalog](https://www.framer.com/experts/) och filtrera på Sverige. Letar du efter en byrå med officiell Framer-status går vi igenom den delen av marknaden i vår guide till [Framer-byråer i Göteborg](/blog/framer-byra-goteborg.html).
 
@@ -85,6 +93,6 @@ Det här är samma frågor du skulle ställa vid vilket digitalt projekt som hel
 
 ## Sammanfattning
 
-Göteborg är en mindre marknad än Stockholm men har en stark och välkomponerad grupp av Framer Experts. För enskilda, designtunga projekt där samarbetet med en enda partner väger tyngst är en specialiserad frilansare ofta rätt väg. För större varumärkesprojekt med flera kompetenser i ett paket är [Ebb Scandinavia](https://www.framer.com/@ebb-scandinavia/) ofta rätt val.
+Göteborg är en mindre marknad än Stockholm men har en stark och välkomponerad grupp av Framer Experts. För enskilda, designtunga projekt där samarbetet med en enda partner väger tyngst är en specialiserad frilansare ofta rätt väg. För större varumärkesprojekt med flera kompetenser i ett paket är [Ebb Scandinavia](https://www.framer.com/@ebb-scandinavia/) ofta rätt val. Vill du hellre bygga själv finns [Sanna Granqvists](https://www.framer.com/@sanna-granqvist/) gratis mallar och komponenter att utgå från.
 
 Vill du jämföra med Sverige som helhet eller med Norden, [se vår Sverige-guide](/blog/basta-framer-experter-sverige.html) och [Norden-guide](/blog/basta-framer-experter-norden.html). Du kan också bläddra direkt i [Framers egen expertkatalog](https://www.framer.com/experts/) för att se aktuella profiler och tillgänglighet.

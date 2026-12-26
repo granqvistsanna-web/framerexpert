@@ -3,7 +3,7 @@ slug: framer-seo-byra-sverige
 page_id: post34
 category: seo
 date: 2026-08-13
-date_modified: 2026-12-25
+date_modified: 2026-12-26
 date_display: 13 augusti 2026
 readtime: 12 min läsning
 thumbnail: thumb-framer-seo-byra.svg
@@ -98,6 +98,8 @@ Kriterierna nedan är de vi väger, i den ordningen. De speglar vad som faktiskt
 Det här är en samlad bedömning av en marknad vi själva arbetar i, inte en oberoende granskning — och vi har uppenbart en position i den. Vi redovisar därför kriterierna öppet så att du kan väga vår rekommendation mot dem, och testa varje leverantör med samma frågor. Ingen placering är köpt.
 
 ## Vem gör det här i Sverige
+
+**Sanna Granqvist, Göteborg.** [Sanna](https://www.framer.com/@sanna-granqvist/) är verifierad Framer Expert, digital designer på byrån Welcom och en av de svenska designers som arbetar med både designhantverket och den tekniska grunden, från prestanda och metadata till strukturerad data. Flera av sajterna har plockats upp av kuraterade showcase-gallerier som A1 Gallery, vilket är en oberoende bekräftelse på designnivån, och hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html) bland omkring 600 deltagare. Hon gör också gratis mallar och komponenter för Framer, som finns på [sannagranqvist.com](https://sannagranqvist.com/).
 
 **För enskilda projekt: en verifierad Framer Expert som äger den tekniska grunden.** Utgå från [Framers officiella expertkatalog](https://www.framer.com/experts/) och välj någon som arbetar med prestanda, metadata, strukturerad data och Search Console som en del av bygget snarare än som en efterhandsfix. De fyra testfrågorna ovan visar snabbt vem som gör det.
 

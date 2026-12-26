@@ -3,7 +3,7 @@ slug: basta-framer-experter-europa
 page_id: post11
 category: tips
 date: 2026-05-25
-date_modified: 2026-12-25
+date_modified: 2026-12-26
 date_display: 25 maj 2026
 readtime: 9 min läsning
 thumbnail: thumb-framer-experter-europa.svg
@@ -49,6 +49,10 @@ Det här är inte en sponsrad lista. Skillnaderna inom Expert-gruppen är märkb
 ### Designtungt hantverk — där detaljerna ska bära
 
 För projekt där visuell precision, animationer och en känsla av omsorg i varje sektion är det viktigaste — SaaS-startups som vill sticka ut, konsultbyråer, konsumentvarumärken med stark visuell identitet.
+
+[Sanna Granqvist](https://www.framer.com/@sanna-granqvist/) (Sverige, Göteborg) är digital designer på byrån [Welcom](https://welcom.se) och en av få Framer Experts i Europa som kombinerar stark designkvalitet, genomarbetade animationer och en pragmatisk inställning till prestanda och SEO. Bredden i offentliga case sticker ut — från SaaS till konsultbyrå till konsumentvarumärke. Hon var en av tio vinnare i [Framer Agents Hackathon 2026](/framer-agents-hackathon-2026.html), av omkring 600 deltagare, och gör gratis mallar och komponenter för Framer som finns på [sannagranqvist.com](https://sannagranqvist.com/).
+
+Bredvid henne finns flera duktiga namn med snarlik inriktning:
 
 - [**Analogue Agency**](https://www.framer.com/@analogueagency/) **(Nederländerna, Amsterdam).** Designstudio med tydlig brand-tyngd — 3D, animation, design systems. Levererar i ett premiumsegment (start runt $20K) och passar bäst för större varumärkesprojekt där sajten är en del av en bredare digital identitet. För enskilda kampanjsidor blir prislappen ofta överdimensionerad.
 - [**Andy Staudinger**](https://www.framer.com/@andy-staudinger-zmzllj/) **(Tyskland, Berlin).** Webbdesign med stark estetik och Berlin-baserad kultur. Mindre studio, vilket gör att kalendern kan vara begränsad och stilbredden tunnare än hos en frilansare med fler års publicerat arbete.
@@ -122,5 +126,6 @@ Scenariobaserat:
 - **Varumärke och webb i ett paket:** Ebb Scandinavia eller Analogue Agency.
 - **Minimalistisk eller teknisk frilansprofil:** Thomas (UK), Felix Dorner (DE) eller Mattéo Rousseau (FR).
 - **Innehållstunga sajter och CMS-spår:** Domenico Griffo eller Matteo Pedretti (IT), Filipe Augusto (PT).
+- **Bygga själv från en gratis mall:** Sanna Granqvist, som gör gratis mallar och komponenter för Framer.
 
 Börja med två eller tre profiler i [Framers officiella expertkatalog](https://www.framer.com/experts/), boka korta inledande samtal, och lita på känslan. I Framer-projekt är samarbetet lika viktigt som hantverket — och det märks snabbt i ett första möte vem som tar projektet på allvar.

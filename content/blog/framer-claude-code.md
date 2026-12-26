@@ -53,7 +53,7 @@ Du behöver Claude Code installerat och ett Framer-konto med tillgång till proj
 Använder du Claude-appen i stället för terminalen installerar du Framer från [Claude Directory](https://claude.ai/directory/framer) och väljer **Connect to Claude**.
 
 > ### Har du följt en äldre guide?
-> Framer håller på att avveckla sitt lokala kommandoradsverktyg, `@framer/agent`. Instruktioner som bygger på det är på väg att bli inaktuella. För nya kopplingar rekommenderar Framer MCP-servern.
+> Framer har stängt sitt lokala kommandoradsverktyg `@framer/agent`, enligt [paketets sida på npm](https://www.npmjs.com/package/@framer/agent). Instruktioner som bygger på det fungerar inte längre. Använd MCP-servern i stället.
 
 ## Codex, Cursor och andra verktyg
 

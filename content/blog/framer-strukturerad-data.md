@@ -3,7 +3,7 @@ slug: framer-strukturerad-data
 page_id: post16
 category: seo
 date: 2026-07-31
-date_modified: 2026-07-31
+date_modified: 2026-12-26
 date_display: 31 juli 2026
 readtime: 9 min läsning
 thumbnail: thumb-framer-jsonld.svg
@@ -17,7 +17,7 @@ intro: "Strukturerad data är hur du berättar för Google exakt vad en sida inn
 related: framer-seo-guide, framer-seo-checklista
 faqs:
   - q: Behöver jag strukturerad data om Framer redan lägger till metadata?
-    a: Framer lägger till grundläggande meta och Open Graph automatiskt, men inte artikelspecifik strukturerad data som BlogPosting eller FAQPage. Vill du ha rich results som FAQ-dropdowns eller artikelhuvuden lägger du till JSON-LD själv.
+    a: Framer lägger till grundläggande meta och Open Graph automatiskt, men inte artikelspecifik strukturerad data som BlogPosting eller FAQPage. Vill du ha med den typen av uppgifter lägger du till JSON-LD själv.
   - q: Var lägger jag JSON-LD i Framer?
     a: I page settings under custom code, i fältet för sidans head. Klistra in ett script-block med type application/ld+json. Du kan lägga det per sida eller globalt för scheman som gäller hela sajten, som Organization.
   - q: Ger strukturerad data automatiskt rich results?
@@ -30,7 +30,7 @@ faqs:
 
 Strukturerad data ändrar inte hur sidan ser ut för besökaren. Den lägger till ett osynligt lager, skrivet i formatet JSON-LD, som beskriver innehållet på ett sätt sökmotorer förstår exakt. I stället för att gissa att en text är en artikel med författare och datum får Google det serverat.
 
-Belöningen är rich results: FAQ-dropdowns direkt i sökträffen, artikelhuvuden med bild och datum, brödsmulor i stället för en naken URL, stjärnbetyg på produkter. De tar mer plats, sticker ut och får fler klick.
+Belöningen kan bli rich results: artikelträffar med bild och datum, brödsmulor i stället för en naken URL eller stjärnbetyg på produkter. De tar mer plats i sökresultatet än en vanlig träff. FAQ hör inte längre dit. Google slutade visa utfällbara frågor och svar den 7 maj 2026.
 
 Framer lägger till grundläggande meta och Open Graph på egen hand, men inte den här typen av sidspecifik markup. Den lägger du till själv, och det är enklare än det låter. Strukturerad data är ett steg i den bredare [Framer SEO-guiden](/blog/framer-seo-guide.html) — här går vi på djupet i just den delen.
 
@@ -60,14 +60,16 @@ Håll `dateModified` uppdaterat när du faktiskt reviderar innehållet. Färskhe
 
 ## FAQPage: för frågor och svar
 
-`FAQPage` är det schema som ger snabbast synlig effekt. Har en sida en sektion med frågor och svar kan Google visa dem som utfällbara rader direkt i sökträffen.
+`FAQPage` ger inte längre någon synlig effekt i Google. Tidigare kunde frågor och svar visas som utfällbara rader i sökträffen, men den [7 maj 2026 togs funktionen bort](https://developers.google.com/search/updates#deprecating-the-faq-rich-result-feature). Har du redan schemat på sajten kan det ligga kvar. Lägg inte tid på att införa det för Googles skull.
 
-Strukturen är en lista av `Question`-objekt, där varje fråga har en `acceptedAnswer` av typen `Answer` med själva svarstexten. Två regler avgör om det fungerar:
+Frågor och svar på själva sidan kan fortfarande vara värdefulla för besökaren. Skriv dem för läsaren och se schemat som ett frivilligt tillägg.
 
-- Frågorna och svaren måste **synas på sidan** för besökaren, inte bara i markup. Dold FAQ-markup bryter mot Googles riktlinjer.
+Strukturen är en lista av `Question`-objekt, där varje fråga har en `acceptedAnswer` av typen `Answer` med själva svarstexten. Använder du det gäller två regler:
+
+- Frågorna och svaren måste **synas på sidan** för besökaren, inte bara i markup. Markup för dolt innehåll bryter mot Googles riktlinjer.
 - Svaren ska vara **äkta svar**, inte länkar eller uppmaningar. Skriv dem så att de är begripliga lösryckta.
 
-Just den här sajten använder `FAQPage` på de flesta artiklar — inklusive den du läser nu.
+Den här sajten har kvar `FAQPage` på de flesta artiklar, inklusive den du läser nu. Vi räknar inte med att det syns i Google.
 
 ## BreadcrumbList: för navigering
 
@@ -86,9 +88,10 @@ Fyll i `name`, `url`, en `logo` (URL till en kvadratisk logotyp) och `sameAs` me
 När grunderna sitter finns fler scheman att lägga till, men bara när de speglar vad sidan faktiskt är:
 
 - `Product` och `Review` för produkt- och tjänstesidor med betyg
-- `HowTo` för stegvisa guider
 - `LocalBusiness` om du har en fysisk verksamhet med adress
 - `VideoObject` om video är en central del av sidan
+
+`HowTo` finns med i många äldre guider, men Google har slutat visa även det resultatet.
 
 Undvik att stapla schema för sakens skull. Google straffar irrelevant eller vilseledande strukturerad data, så varje schema du lägger till ska motsvara något som verkligen finns på sidan.
 

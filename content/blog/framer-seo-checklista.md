@@ -3,7 +3,7 @@ slug: framer-seo-checklista
 page_id: post15
 category: seo
 date: 2026-07-31
-date_modified: 2026-07-31
+date_modified: 2026-12-26
 date_display: 31 juli 2026
 readtime: 8 min läsning
 thumbnail: thumb-framer-seo-checklista.svg
@@ -49,7 +49,7 @@ Grunden som avgör om Google kan crawla och gilla sajten.
 - **301-redirects** uppsatta för varje URL du ändrat eller flyttat
 - **Egen domän** kopplad och verifierad, inte kvar på Framer-subdomänen
 - **HTTPS** aktivt på alla sidor (Framer sköter certifikatet, men verifiera)
-- **Strukturerad data** tillagd via custom code — BlogPosting, BreadcrumbList, FAQPage där det passar
+- **Strukturerad data** tillagd via custom code — BlogPosting och BreadcrumbList (FAQPage ger inget synligt resultat i Google sedan maj 2026)
 - JSON-LD **validerad** i Googles Rich Results Test innan publicering
 - **Core Web Vitals** gröna i PageSpeed Insights på varje viktig sida
 

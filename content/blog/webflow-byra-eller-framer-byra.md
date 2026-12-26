@@ -3,7 +3,7 @@ slug: webflow-byra-eller-framer-byra
 page_id: post13
 category: comparison
 date: 2026-05-25
-date_modified: 2026-05-25
+date_modified: 2026-12-26
 date_display: 25 maj 2026
 readtime: 8 min läsning
 thumbnail: thumb-webflow-byra-framer-byra.svg
@@ -69,7 +69,7 @@ För alla andra typer av projekt har Framer tagit över. Det är snabbare att by
 
 Det är här flest beställare missförstår. Den månadskostnad som visas på prislistan är sällan vad du faktiskt betalar.
 
-**Framers prissättning** är relativt rättfram. Basic-planen ligger på cirka 10 dollar i månaden vid årsbetalning, Pro på cirka 30 dollar och Scale för stora team. Editor-platser ingår på de högre nivåerna — Pro rymmer tio redaktörer utan extra kostnad. För en typisk sajt hos ett mindre eller medelstort företag landar plattformskostnaden mellan 100 och 350 kronor i månaden.
+**Framers prissättning** är relativt rättfram. Basic-planen ligger på cirka 10 dollar i månaden vid årsbetalning, Pro på cirka 30 dollar, och Enterprise har pris på offert. Workspace-ägaren ingår, medan varje extra redaktör kostar 20 dollar i månaden. För en typisk sajt hos ett mindre eller medelstort företag landar plattformskostnaden på ungefär 110–340 kronor i månaden, plus eventuella extra redaktörer.
 
 **Webflows prissättning** är mer komplex. Site plan börjar på cirka 14 dollar i månaden för Basic, men för en växande byråsajt med ett team som arbetar i den blir totalbilden en annan: Site plan (39 dollar), Workspace-plats (49 dollar per fullständig plats), plus appar och tillägg som ofta hamnar kring 50 dollar i månaden. Det landar i 138 dollar eller mer per månad — drygt 1 500 kronor — innan du ens räknar in extra CMS-poster eller bandbreddsavgifter när du går över taket.
 

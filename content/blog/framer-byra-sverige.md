@@ -3,7 +3,7 @@ slug: framer-byra-sverige
 page_id: post33
 category: tips
 date: 2026-08-13
-date_modified: 2026-08-13
+date_modified: 2026-12-26
 date_display: 13 augusti 2026
 readtime: 11 min läsning
 thumbnail: thumb-framer-byra-sverige.svg
@@ -86,7 +86,7 @@ Fyra kontroller, alla möjliga att göra på en halvtimme utan teknisk bakgrund.
 | Migrering från WordPress, tillägg | 25 000–75 000 kr | 50 000–150 000 kr |
 | Löpande avtal per månad | 5 000–15 000 kr | 20 000–60 000 kr |
 
-Timpriset ligger på 1 000–1 500 kr hos en frilansande Framer-expert och 1 400–2 200 kr hos etablerade specialister och byråer. Siffrorna gäller svenska marknaden i augusti 2026 och avser bygget, exklusive Framers abonnemang på cirka 25–30 USD per månad för Pro-planen.
+Timpriset ligger på 1 000–1 500 kr hos en frilansande Framer-expert och 1 400–2 200 kr hos etablerade specialister och byråer. Siffrorna gäller svenska marknaden i augusti 2026 och avser bygget, exklusive Framers abonnemang, som för Pro-planen kostar 30 euro per månad vid årsbetalning.
 
 Hela metoden bakom siffrorna, och de sju faktorer som avgör var i spannet du hamnar, finns i [vad det kostar att anlita en Framer-expert](/blog/anlita-framer-expert-kostnad.html).
 

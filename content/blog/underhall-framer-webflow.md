@@ -3,7 +3,7 @@ slug: underhall-framer-webflow
 page_id: post29
 category: comparison
 date: 2026-08-05
-date_modified: 2026-08-05
+date_modified: 2026-12-26
 date_display: 5 augusti 2026
 readtime: 8 min läsning
 thumbnail: thumb-underhall-framer-webflow.svg
@@ -63,7 +63,7 @@ Framer har en liknande funktion under "Staging & Versions" i projektinställning
 
 ## Löpande kostnad: vad du faktiskt betalar för
 
-Grovt jämfört (kolla alltid aktuella priser innan beslut, planerna ändras löpande): Webflows CMS-hostingplaner har legat runt 23–29 dollar i månaden, medan Framer Pro har legat runt 30 dollar mot Webflow Premium runt 25 dollar — men Webflow Premium har historiskt saknat funktioner som staging och A/B-testning som ingår i Framer Pro. Ingen av plattformarna är alltså entydigt billigast rakt av; det beror på vilken nivå du faktiskt behöver.
+Grovt jämfört (kolla alltid aktuella priser innan beslut, planerna ändras löpande): Webflows CMS-hostingplaner har legat runt 23–29 dollar i månaden, medan Framer Pro kostar 30 dollar vid årsbetalning mot Webflow Premium runt 25 dollar — men Webflow Premium har historiskt saknat staging, som ingår i Framer Pro. A/B-testning är ett betalt tillägg i Framer. Ingen av plattformarna är alltså entydigt billigast rakt av; det beror på vilken nivå du faktiskt behöver.
 
 Lägg därtill Framers extra beroende av Zapier eller Make för integrationer som Webflow ofta löser inbyggt — det kan lägga till allt från någon hundralapp till några tusenlappar i månaden beroende på volym och antal kopplingar, en kostnad som lätt glöms bort i den initiala kalkylen.
 

@@ -3,7 +3,7 @@ slug: framer-pris
 page_id: post14
 category: tips
 date: 2026-07-30
-date_modified: 2026-08-05
+date_modified: 2026-12-26
 date_display: 30 juli 2026
 readtime: 8 min läsning
 thumbnail: thumb-framer-pris.svg
@@ -17,13 +17,13 @@ intro: "Framer marknadsförs som ett prisvärt sätt att bygga en modern sajt, m
 related: vad-ar-framer, framer-vs-wordpress
 faqs:
   - q: Vad kostar Framer i månaden?
-    a: Framers gratisplan räcker för att testa. Mini kostar cirka 5 USD/månad och ger egen domän, Basic cirka 15 USD/månad öppnar CMS, och Pro cirka 25–30 USD/månad lägger till lösenordsskydd och A/B-test. Priset debiteras per sajt.
+    a: Basic kostar 10 euro i månaden och Pro 30 euro i månaden vid årsbetalning, enligt Framers prissida i december 2026. Det motsvarar ungefär 110 respektive 340 kr. Gratisplanen räcker för att testa, och Enterprise har pris på offert. Du betalar per sajt.
   - q: Är Framer gratis?
-    a: Det finns en gratisplan, men den publicerar bara på en Framer-subdomän (dinsajt.framer.website) och saknar CMS. För en riktig sajt med egen domän behöver du minst Mini-planen.
+    a: Det finns en gratisplan där du kan designa, testa CMS:et och publicera på en Framer-subdomän (dinsajt.framer.website). Framer rekommenderar den för icke-kommersiellt bruk. För egen domän behöver du minst Basic.
   - q: Vad kostar det att anlita någon som bygger en Framer-sajt?
     a: På svenska marknaden kostar en landningssida 25 000–60 000 kr hos en frilansande Framer-expert, en företagssajt på 5–8 sidor 60 000–120 000 kr, och en större sajt med CMS och animationer från 120 000 kr. Via byrå ligger nivåerna två till tre gånger högre — en komplett företagssajt kostar där 150 000 kr och uppåt.
   - q: Tillkommer det kostnader utöver abonnemanget?
-    a: Domän kostar runt 100–200 kr per år. I övrigt ingår hosting, SSL, bildoptimering och CDN i Framer-abonnemanget. Vill du ha löpande uppdateringar av någon annan tillkommer arvode för det.
+    a: Domän kostar runt 100–200 kr per år, men Framer erbjuder en gratis eller rabatterad domän när du köper en årsplan. Hosting, SSL, bildoptimering och CDN ingår i abonnemanget. Extra redaktörer, fler språk, A/B-test och mer bandbredd kostar extra, liksom löpande uppdateringar som någon annan gör.
   - q: Är Framer billigare än WordPress?
     a: Oftast ja, och framför allt mer förutsägbart. WordPress lägger till hosting, tema, plugins och underhåll ovanpå. Framer samlar det mesta i en abonnemangsavgift.
 ---
@@ -32,18 +32,20 @@ faqs:
 
 En Framer-sajt kostar dig två saker: ett abonnemang till Framer, och eventuellt arvode till den som bygger den.
 
-Bygger du själv landar du på abonnemanget plus en domän — i praktiken några hundralappar i månaden. Anlitar du en expert tillkommer en engångskostnad för bygget som på svenska marknaden rör sig från 25 000 kr för en landningssida till 120 000 kr och uppåt för en fullständig sajt hos en frilansare, och från 150 000 kr via byrå. Resten av guiden bryter ner varför spannet är så brett.
+Bygger du själv landar du på abonnemanget plus en domän — ungefär 110–340 kr i månaden vid årsbetalning. Anlitar du en expert tillkommer en engångskostnad för bygget som på svenska marknaden rör sig från 25 000 kr för en landningssida till 120 000 kr och uppåt för en fullständig sajt hos en frilansare, och från 150 000 kr via byrå. Resten av guiden bryter ner varför spannet är så brett.
 
 ## Framers egna abonnemang
 
-Framer tar betalt per sajt, inte per användare, och prissätter i dollar. Planerna 2026 ser i grova drag ut så här:
+Framer tar betalt per sajt, och extra redaktörer kostar 20 euro per person och månad. Så här ser planerna ut på [Framers prissida](https://www.framer.com/pricing) i december 2026, med priser vid årsbetalning:
 
-- **Free** — gratis, men publicerar bara på en Framer-subdomän (`dittnamn.framer.website`) och saknar CMS. Bra för att testa och lära, inte för en riktig sajt.
-- **Mini** — från cirka 5 USD/månad. Ger dig egen domän. Räcker för en enkel landningssida utan dynamiskt innehåll.
-- **Basic** — från cirka 15 USD/månad. Öppnar CMS, så du kan bygga en blogg eller case-sektion, och höjer gränsen för formulärinlämningar.
-- **Pro** — från cirka 25–30 USD/månad. Lägger till lösenordsskyddade sidor, A/B-test och högre gränser. Det är planen de flesta företagssajter landar på.
+- **Free:** gratis, men sajten ligger på en Framer-subdomän (`dittnamn.framer.website`). Du får testa CMS:et med upp till 10 samlingar. Bra för att lära sig verktyget, inte för en företagssajt.
+- **Basic:** 10 euro i månaden. Egen domän, 30 sidor, 2 CMS-samlingar, 1 000 CMS-poster och lösenordsskydd. Räcker för en mindre sajt med till exempel en blogg och en case-sektion.
+- **Pro:** 30 euro i månaden. 150 sidor, 10 CMS-samlingar, 2 500 CMS-poster, redirects, staging och branches. Passar de flesta företagssajter.
+- **Enterprise:** pris på offert, för organisationer som behöver egna gränser, SSO och avtalad drifttid.
 
-Priserna är lägre om du betalar årsvis. Räkna med runt 50–300 kr i månaden beroende på plan och växelkurs. Det finns även dyrare Business- och Enterprise-nivåer, men de är sällan aktuella för en vanlig marknadssajt.
+Betalar du månadsvis kostar Basic 15 dollar och Pro 45 dollar i månaden. Med eurokursen i december 2026, drygt 11 kr, blir årspriset ungefär 110 kr i månaden för Basic och 340 kr för Pro. A/B-test, fler språk och extra bandbredd är tillägg med egna priser.
+
+I äldre guider kan du läsa om planerna Mini och Scale. De säljs inte längre. Har du kvar en plan som du köpte före den 9 oktober 2025 behåller du dess pris och gränser tills du byter plan eller säger upp den, enligt [Framers hjälpartikel om äldre planer](https://www.framer.com/help/articles/legacy-plans/).
 
 En sak att veta: abonnemanget gäller per publicerad sajt. Har du flera separata webbplatser betalar du för var och en.
 
@@ -51,7 +53,7 @@ En sak att veta: abonnemanget gäller per publicerad sajt. Har du flera separata
 
 Framer är gjort för att man ska kunna bygga utan utvecklare, så det här är ett fullt realistiskt alternativ om du har tid och känsla för design. Då är abonnemanget plus domän hela din kostnad.
 
-Domänen köper du separat, till exempel en `.se` för runt 100–200 kr per år. Allt annat — hosting, SSL-certifikat, bildoptimering och CDN — ingår i Framer-abonnemanget. Du behöver inte köpa till något för att sajten ska fungera och vara snabb.
+En domän, till exempel en `.se`, kostar runt 100–200 kr per år om du köper den separat. Med en årsplan kan du hämta ut en gratis eller rabatterad domän via Framer. Hosting, SSL-certifikat, bildoptimering och CDN ingår i abonnemanget. Du behöver inte köpa till något för att en vanlig sajt ska fungera och vara snabb.
 
 Den verkliga kostnaden när du bygger själv är din tid. En enkel sida på en mall tar en kväll. En genomarbetad sajt med egen design, CMS och animationer tar betydligt längre, och det är oftast där folk väljer att ta hjälp — inte för att verktyget kräver det, utan för att resultatet blir bättre och går snabbare med någon som kan plattformen.
 
@@ -76,16 +78,16 @@ Det som driver priset uppåt är mängden unik design och mängden innehåll. En
 Ett räkneexempel gör det konkret. Säg att du anlitar en frilansare för en företagssajt på sex sidor och lägger dig på Pro-planen:
 
 - Bygge (engångskostnad): cirka 85 000 kr
-- Framer Pro, årsvis: cirka 2 000–3 000 kr per år
+- Framer Pro, årsvis: 360 euro, cirka 4 000 kr per år
 - Domän: cirka 150 kr per år
 
-Första året landar då på runt 87 000–88 000 kr, och åren därefter på ett par tusen kronor plus domän — så länge du sköter uppdateringarna själv, vilket är fullt görbart i Framer. Vill du att någon annan håller sajten uppdaterad tillkommer arvode för det: räkna med 5 000–15 000 kr i månaden för ett löpande avtal på 4–10 timmar.
+Första året landar då på runt 89 000 kr, och åren därefter på drygt 4 000 kr per år inklusive domän — så länge du sköter uppdateringarna själv, vilket är fullt görbart i Framer. Vill du att någon annan håller sajten uppdaterad tillkommer arvode för det: räkna med 5 000–15 000 kr i månaden för ett löpande avtal på 4–10 timmar.
 
 Bygger du i stället allt själv försvinner engångskostnaden helt, och du betalar bara abonnemang och domän.
 
 ## Hur det står sig mot WordPress
 
-Framers styrka i en prisjämförelse är förutsägbarheten. En WordPress-sajt kan verka billigare på pappret eftersom mjukvaran är gratis, men när hosting, premiumtema, betalda plugins och löpande underhåll räknas in landar en typisk WordPress-sajt ofta på 500–5 000 kr i månaden. Framer samlar hosting, säkerhet och optimering i en enda avgift, och det tillkommer inga plugin-kostnader eller akuta underhållsräkningar. Vi går igenom skillnaderna på djupet i [Framer vs WordPress](/blog/framer-vs-wordpress.html).
+Framers styrka i en prisjämförelse är förutsägbarheten. En WordPress-sajt kan verka billigare på pappret eftersom mjukvaran är gratis, men när hosting, premiumtema, betalda plugins och löpande underhåll räknas in landar en typisk WordPress-sajt ofta på 500–5 000 kr i månaden. Framer samlar hosting, säkerhet och optimering i en enda avgift, och du slipper plugin-kostnader och akuta underhållsräkningar. Vi går igenom skillnaderna på djupet i [Framer vs WordPress](/blog/framer-vs-wordpress.html).
 
 ## Så tänker du kring kostnaden
 

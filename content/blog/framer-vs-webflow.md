@@ -16,7 +16,7 @@ intro: "Framer och Webflow är de två starkaste no-code-alternativen för den s
 related: framer-vs-wordpress, vad-ar-framer
 faqs:
   - q: Är Framer billigare än Webflow?
-    a: På ingångsnivå ja. Framers Basic-plan ligger lägre i pris än Webflows Basic, och skillnaden blir tydlig när du bara behöver en enkel sajt. På högre nivåer med mycket CMS-innehåll blir Webflow ofta mer kostnadseffektivt per artikel.
+    a: På ingångsnivå ja. Framer Basic kostar 10 dollar i månaden vid årsbetalning och Webflow Basic 15 dollar. På nästa nivå är det tvärtom: Webflow Premium kostar 25 dollar och Framer Pro 30 dollar, och Webflow har betydligt fler CMS-poster inräknade.
   - q: Kan man bygga e-handel i Framer?
     a: Bara via integration, oftast Shopify. Framer har ingen inbyggd e-handel, medan Webflow har ett fullständigt e-handelssystem med produkthantering, lager och checkout direkt i plattformen. Vill du sälja på allvar är Webflow det tryggare valet.
   - q: Är Framer nybörjarvänligare än Webflow?
@@ -33,7 +33,7 @@ faqs:
 
 - **Framer** är snabbast från idé till publicerad sajt, med Figma-liknande gränssnitt och starka animationer.
 - **Webflow** är kraftfullare för större innehållssajter, komplex CMS-struktur och native e-handel.
-- På pris vinner Framer på ingångsnivå, Webflow på större projekt med mycket CMS-innehåll.
+- På pris vinner Framer på ingångsnivå, Webflow från mellannivån och uppåt när sajten har mycket CMS-innehåll.
 - Båda har utmärkt SEO-grund — valet avgörs sällan av teknik, oftare av arbetsflöde och projekttyp.
 - Bygger du en landningssida eller en portfolio: Framer. Bygger du en webbshop eller ett stort content-nav: Webflow.
 
@@ -87,11 +87,11 @@ Ingen av dem är en SEO-genväg. Ranking kommer fortfarande från bra innehåll,
 
 ## Pris
 
-Prisjämförelsen beror på vilken nivå du tittar på. Framer är billigare på ingångsnivå — Basic-planen hamnar ungefär $10 per månad vid årsbetalning och passar en enkel sajt med få sidor. Webflows Basic ligger något högre på runt $14 per månad. Notera att Framer förenklade sin prissättning hösten 2025 och tog bort den tidigare Mini-planen, och i juni 2026 försvann även Scale. Planerna är nu Free, Basic, Pro och Enterprise.
+Prisjämförelsen beror på vilken nivå du tittar på. Framer är billigare på ingångsnivå — Basic-planen hamnar ungefär $10 per månad vid årsbetalning och passar en enkel sajt med få sidor. Webflows Basic kostar $15 per månad vid årsbetalning och saknar CMS, medan CMS ingår i Framers Basic. Notera att Framer förenklade sin prissättning hösten 2025 och tog bort den tidigare Mini-planen, och i juni 2026 försvann även Scale. Planerna är nu Free, Basic, Pro och Enterprise.
 
-På mellannivån blir det mer jämnt. Framers Pro ligger kring $30 per månad och Webflows CMS runt $23 per månad. Pro i Framer ger dig fler CMS-items, staging och redirects; Webflows CMS-plan ger generellt fler items per samling men inte nödvändigtvis bättre design-funktioner. Båda plattformarna har separata kostnader för team-seats ovanpå site-planen, vilket är lätt att missa när du räknar totalkostnad.
+På mellannivån är Webflow billigare. I maj 2026 slog Webflow ihop sina CMS- och Business-planer till Premium, som kostar $25 per månad vid årsbetalning och $39 vid månadsbetalning. Framer Pro kostar $30 vid årsbetalning. I Premium ingår 20 000 CMS-poster och 40 samlingar, i Pro 2 500 poster och 10 samlingar. Fler som ska redigera kostar extra hos båda: $20 per månad för en extra redaktör i Framer, och i Webflow $15 för en begränsad plats eller $39 för en fullständig vid årsbetalning.
 
-När du kommer upp i stora sajter — tusentals CMS-items, flera content-typer, high-traffic sajter — blir Webflows Business-plan ofta mer kostnadseffektiv per artikel. I Framer köper du till mer utrymme på Pro, upp till 40 000 CMS-poster och 40 samlingar. Behöver du mer än så är det Enterprise som gäller.
+Skillnaden växer med mängden innehåll. I Framer köper du till poster på Pro för $20 per 10 000, upp till 40 000 poster och 40 samlingar. En sajt med 20 000 poster hamnar då på ungefär $70 per månad i Framer, mot $25 i Webflow. Över Framers tak är det Enterprise som gäller. Webflow har också Team från $2 500 per månad, och Enterprise för ännu större sajter.
 
 Aktuella priser finns på [framer.com/pricing](https://www.framer.com/pricing) och [webflow.com/pricing](https://webflow.com/pricing). Jämför alltid samma betalningsperiod. Hos Framer är årspriset en tredjedel lägre än månadspriset: 10 i stället för 15 dollar för Basic och 30 i stället för 45 dollar för Pro.
 

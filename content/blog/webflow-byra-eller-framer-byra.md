@@ -47,7 +47,7 @@ En Webflow-byrå och en Framer-byrå kan båda leverera en högkvalitativ sajt. 
 
 Webflow är fortfarande den mer kraftfulla plattformen för vissa projekttyper, och en duktig Webflow-byrå kan leverera saker som helt enkelt inte går att bygga lika rent i Framer.
 
-Det gäller framför allt **stora innehållssajter** med tusentals artiklar, flera innehållstyper och redaktionella arbetsflöden. Webflows CMS kan hantera upp till en miljon poster per projekt sedan januari 2026, och låter dig bygga komplexa relationer mellan samlingar. En B2B-sajt med blogg, case, rapporter, evenemang och en kundportal i samma struktur hör hemma i Webflow.
+Det gäller framför allt **stora innehållssajter** med tusentals artiklar, flera innehållstyper och redaktionella arbetsflöden. Webflows CMS rymmer 20 000 poster på Premium-planen och upp till en miljon på Enterprise, och låter dig bygga komplexa relationer mellan samlingar. En B2B-sajt med blogg, case, rapporter, evenemang och en kundportal i samma struktur hör hemma i Webflow.
 
 Det gäller också **inbyggd e-handel**. Webflow Ecommerce har produkthantering, varianter, lager, rabattkoder, skatteregler och kassa direkt i plattformen. Det är inte Shopify-nivå, men för en liten till medelstor butik med starkt varumärke är det en seriös produkt. Framer har ingen motsvarande inbyggd funktion — där löser man e-handel via integration med Shopify eller Lemon Squeezy, vilket fungerar för enklare försäljning men inte för en webbshop med bred produktkatalog.
 
@@ -71,11 +71,13 @@ Det är här flest beställare missförstår. Den månadskostnad som visas på p
 
 **Framers prissättning** är relativt rättfram. Basic-planen ligger på cirka 10 dollar i månaden vid årsbetalning, Pro på cirka 30 dollar, och Enterprise har pris på offert. Workspace-ägaren ingår, medan varje extra redaktör kostar 20 dollar i månaden. För en typisk sajt hos ett mindre eller medelstort företag landar plattformskostnaden på ungefär 110–340 kronor i månaden, plus eventuella extra redaktörer.
 
-**Webflows prissättning** är mer komplex. Site plan börjar på cirka 14 dollar i månaden för Basic, men för en växande byråsajt med ett team som arbetar i den blir totalbilden en annan: Site plan (39 dollar), Workspace-plats (49 dollar per fullständig plats), plus appar och tillägg som ofta hamnar kring 50 dollar i månaden. Det landar i 138 dollar eller mer per månad — drygt 1 500 kronor — innan du ens räknar in extra CMS-poster eller bandbreddsavgifter när du går över taket.
+**Webflows prissättning** har fler delar. Basic kostar 15 dollar i månaden vid årsbetalning men saknar CMS. Premium kostar 25 dollar och ersatte de tidigare CMS- och Business-planerna i maj 2026. Ägarens plats ingår, medan varje extra person kostar 15 dollar i månaden för en begränsad plats eller 39 dollar för en fullständig. Vill teamet ha fler testsajter och delade bibliotek tillkommer en Workspace-plan från 19 dollar.
+
+För en sajt med CMS och en extra redaktör blir det ungefär 40 dollar i månaden i Webflow Premium och 50 dollar i Framer Pro. Behöver den extra personen kunna designa i Webflow blir det i stället 64 dollar. Själva plattformsavgiften avgör alltså sällan valet. Aktuella priser finns på [webflow.com/pricing](https://webflow.com/pricing) och [framer.com/pricing](https://www.framer.com/pricing).
 
 Lägg därtill arbetstimmar. En typisk Framer-byrå tar färre timmar för samma omfattning, eftersom plattformen kräver mindre uppsättning från start. För en standard B2B-sajt med tio sidor och en blogg pratar vi om en skillnad på 30–50 procent i levererade timmar — en konkret rad i offerten.
 
-Det här betyder inte att Framer alltid är billigast. För en stor innehållssajt med tusentals artiklar blir Webflows pris per artikel mer kostnadseffektivt på sikt. Men för de flesta mindre och medelstora projekt vinner Framer både i ingångspris och i totalkostnad sett över tre år.
+Det här betyder inte att Framer alltid är billigast. För en stor innehållssajt med tusentals artiklar blir Webflows pris per artikel mer kostnadseffektivt på sikt. För de flesta mindre och medelstora projekt är det i stället färre arbetstimmar som gör Framer billigare, inte månadsavgiften.
 
 ## Underhåll och redigering efter lansering
 

@@ -121,7 +121,7 @@
         "name": "Har Webflow en gräns för hur mycket CMS-innehåll jag kan ha?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja, gränserna är knutna till planen. Starter (gratis) ger 50 poster, medan Premium och Team gav 20 000 CMS-poster per maj 2026 (upp från tidigare 10 000), med 40 respektive 100 samlingar. Väx du förbi taket på din nuvarande plan behöver du uppgradera."
+          "text": "Ja, gränserna är knutna till planen. Starter (gratis) ger 50 poster, och Premium ger 20 000 poster och 40 samlingar. Team har 100 samlingar. Basic saknar CMS. Växer du förbi taket på din nuvarande plan behöver du uppgradera."
         }
       },
       {
@@ -129,7 +129,7 @@
         "name": "Blir en Framer-sajt svår att underhålla om den växer?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja, om strukturen inte är genomtänkt från början. Framer sätter ingen hård CMS-gräns på samma sätt som Webflow, men en sajt med många unika, för hand byggda sidor istället för komponenter och samlingar blir snabbt tung att ändra i — problemet är strukturellt, inte en plattformsbegränsning."
+          "text": "Ja, om strukturen inte är genomtänkt från början. Framer har CMS-gränser per plan precis som Webflow, men det är sällan de som ställer till det. En sajt med många unika, för hand byggda sidor istället för komponenter och samlingar blir snabbt tung att ändra i. Problemet är oftast strukturellt."
         }
       },
       {
@@ -248,16 +248,17 @@
       <p>Webflow sparar automatiska backuper som går att återställa i sin helhet, och sedan en uppdatering i mars 2024 påverkar en återställning inte längre Collection- eller post-ID:n — vilket betyder att API-kopplingar och tredjepartsintegrationer överlever en återställning utan att gå sönder.</p>
       <p>Framer sparar versioner löpande: ögonblicksbilder var femte minut de senaste fyra timmarna, varje timme det senaste dygnet, och dagligen därefter. Skillnaden mot Webflow är hur återställningen går till — du öppnar en tidigare version, kopierar det innehåll du vill ha tillbaka, och klistrar in det i den aktuella versionen, snarare än att trycka på en knapp och återställa hela sajten. Mer manuellt, men lika tillförlitligt för att inte tappa arbete permanent. Publicerar du en ny version skapas dessutom en egen post under "Staging &amp; Versions" i projektinställningarna.</p>
       <h2>CMS-skala: här skiljer det sig på riktigt</h2>
-      <p>Webflow har en tydlig, publicerad gräns: Starter (gratis) ger 50 poster, medan Premium och Team-planerna gav 20 000 CMS-poster per maj 2026 (upp från tidigare 10 000 poster), med 40 respektive 100 samlingar. Gränsen är förutsägbar — du vet exakt när du behöver uppgradera plan.</p>
-      <p>Framer har ingen lika hårt publicerad gräns, men det betyder inte att skala är gratis. Problemet är strukturellt snarare än en teknisk spärr: en sajt byggd med många unika, för hand konstruerade sidor istället för komponenter och CMS-samlingar blir tung att underhålla långt innan den når något tak — enligt flera oberoende jämförelser börjar det märkas redan runt femtio sidor om strukturen inte är genomtänkt från start. Lösningen är att bygga med samlingar och komponenter från början, inte att vänta tills det gör ont.</p>
+      <p>Båda plattformarna har publicerade gränser per plan. I Webflow ger Starter (gratis) 50 poster och Premium 20 000 poster och 40 samlingar, medan Basic saknar CMS. Tidigare kunde man köpa till fler poster, men det tillägget försvann när planerna gjordes om i maj 2026.</p>
+      <p>I Framer ger Basic 1 000 poster och 2 samlingar, och Pro 2 500 poster och 10 samlingar. På Pro går det att köpa till upp till 40 000 poster och 40 samlingar.</p>
+      <p>Men gränserna är sällan det första problemet. En sajt byggd med många unika, för hand konstruerade sidor istället för komponenter och CMS-samlingar blir tung att underhålla långt innan den når något tak — enligt flera oberoende jämförelser börjar det märkas redan runt femtio sidor om strukturen inte är genomtänkt från start. Lösningen är att bygga med samlingar och komponenter från början, inte att vänta tills det gör ont.</p>
       <h2>Integrationer: plugin-hylla vs bygga själv</h2>
       <p>Det här är kanske den tydligaste praktiska skillnaden i löpande underhåll. Webflow har över 270 inbyggda integrationer och ytterligare några hundra i sitt appekosystem — de flesta vanliga kopplingar (CRM, e-postmarknadsföring, analys) fungerar utan extra mellanhand.</p>
       <p>Framer saknar ett motsvarande bibliotek. Vill du koppla formulär eller annan data till externa verktyg går vägen via webhook, oftast i kombination med Zapier eller Make (vi går igenom exakt hur i vår <a href="/blog/framer-formular-automatisering.html">guide till formulär och automatisering i Framer</a>). Det fungerar bra, men det är ett extra lager att hålla koll på: en trasig webhook eller en Zap som slutat fungera upptäcks inte av sig själv, och Zapier eller Make tillkommer ofta som en egen löpande kostnad utöver själva sajtabonnemanget.</p>
       <h2>Staging och testmiljö</h2>
-      <p>Webflow erbjuder staging-sajter kopplat till Workspace-planen — gratis staging-sajter syns under Webflows eget subdomännamn utan egen domän kopplad.</p>
+      <p>I Webflow kan du publicera sajten på en gratis webflow.io-adress och testa där innan ändringarna går ut på den egna domänen. Hur många testsajter utan betald plan du får ha samtidigt beror på Workspace-planen: två på Starter, tio på Core och obegränsat på Growth. Mer avancerade publiceringsflöden, där testversionen hålls isolerad från pågående ändringar, ingår från Team-planen.</p>
       <p>Framer har en liknande funktion under "Staging &amp; Versions" i projektinställningarna, men den kräver att en egen domän är kopplad till projektet för att bli tillgänglig. Sitter du fortfarande på Framers standarddomän får du testa förändringar i förhandsvisningen istället för en riktig staging-miljö.</p>
       <h2>Löpande kostnad: vad du faktiskt betalar för</h2>
-      <p>Grovt jämfört (kolla alltid aktuella priser innan beslut, planerna ändras löpande): Webflows CMS-hostingplaner har legat runt 23–29 dollar i månaden, medan Framer Pro kostar 30 dollar vid årsbetalning mot Webflow Premium runt 25 dollar — men Webflow Premium har historiskt saknat staging, som ingår i Framer Pro. A/B-testning är ett betalt tillägg i Framer. Ingen av plattformarna är alltså entydigt billigast rakt av; det beror på vilken nivå du faktiskt behöver.</p>
+      <p>Vid årsbetalning kostar Webflow Premium 25 dollar i månaden och Framer Pro 30 dollar. På ingångsnivån är det tvärtom, med 15 dollar för Webflow Basic och 10 dollar för Framer Basic. Fler som ska redigera kostar 20 dollar per person i Framer, och 15 eller 39 dollar i Webflow beroende på behörighet. A/B-testning är ett betalt tillägg på båda. Ingen av plattformarna är alltså billigast rakt av, så räkna på den nivå du faktiskt behöver. Planerna ändras ofta, så kontrollera <a href="https://webflow.com/pricing" target="_blank" rel="noopener">webflow.com/pricing</a> och <a href="https://www.framer.com/pricing" target="_blank" rel="noopener">framer.com/pricing</a> innan du bestämmer dig.</p>
       <p>Lägg därtill Framers extra beroende av Zapier eller Make för integrationer som Webflow ofta löser inbyggt — det kan lägga till allt från någon hundralapp till några tusenlappar i månaden beroende på volym och antal kopplingar, en kostnad som lätt glöms bort i den initiala kalkylen.</p>
       <h2>Innehållsunderhåll: det som är lika på båda plattformarna</h2>
       <p>Oavsett plattform återstår samma redaktionella arbete: trasiga länkar att hitta och fixa, redirects att hålla ordning på när innehåll flyttas eller tas bort, bilder att komprimera och alt-texter att hålla uppdaterade, och en regelbunden koll av <a href="/blog/framer-core-web-vitals.html">Core Web Vitals</a> för att fånga prestandaförsämringar innan de syns i rankingen. Det här är den del av underhållet som ofta väger tyngst i praktiken, och den skiljer sig knappt alls mellan plattformarna — se vår <a href="/blog/framer-seo-checklista.html">SEO-checklista för Framer</a> för en konkret genomgång.</p>
@@ -265,7 +266,7 @@
       <ul>
         <li><strong>Mycket integrationer mot ett befintligt verktygsstack</strong> (CRM, marketing automation, betalningar) — Webflows inbyggda ekosystem betyder mindre löpande övervakning av tredjepartskopplingar.</li>
         <li><strong>Enklare marknadssajt med få externa kopplingar</strong> — Framers enkelhet vinner, och Zapier/Make-beroendet för de fåtal integrationer du faktiskt behöver blir aldrig ett problem.</li>
-        <li><strong>Innehåll som väntas växa förbi tiotusentals poster</strong> — kontrollera Webflows plangränser tidigt, det är en hård gräns du annars stöter på med kort varsel.</li>
+        <li><strong>Innehåll som väntas växa förbi tiotusentals poster</strong> — kontrollera plangränserna tidigt. Webflow Premium stannar vid 20 000 poster och Framer Pro vid 40 000 med tillägg.</li>
         <li><strong>Många unika landningssidor snarare än CMS-tungt innehåll</strong> — lägg extra omsorg på komponentstruktur i Framer från start, det är där skalproblemen annars smyger sig in.</li>
       </ul>
       <h2>Sammanfattning</h2>

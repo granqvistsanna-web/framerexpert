@@ -3,7 +3,7 @@ slug: framer-seo-checklista
 page_id: post15
 category: seo
 date: 2026-07-31
-date_modified: 2026-07-31
+date_modified: 2026-12-26
 date_display: 31 juli 2026
 readtime: 8 min läsning
 thumbnail: thumb-framer-seo-checklista.svg
@@ -14,7 +14,7 @@ description: "Framer SEO-checklista 2026 — 24 konkreta punkter för sidinstäl
 og_description: "24 konkreta SEO-punkter att bocka av innan du publicerar din Framer-sajt — sidinställningar, teknik, innehåll och uppföljning."
 excerpt: "24 konkreta punkter för sidinställningar, teknik, innehåll och uppföljning — bocka av innan du publicerar."
 intro: "En sajt som rankar är sällan resultatet av ett trick, utan av att inget viktigt glömts bort. Den här checklistan går igenom vad du bör bocka av på en Framer-sajt innan du trycker på publish — indelad i fyra faser, från sidinställningar till uppföljning."
-related: framer-seo-guide, framer-core-web-vitals
+related: framer-seo-guide, framer-core-web-vitals, framer-seo-byra-sverige
 faqs:
   - q: Måste jag göra allt på listan innan lansering?
     a: Nej. Sidinställningarna och det tekniska bör sitta innan du publicerar, men innehållsarbetet och uppföljningen är löpande. Se listan som en prioritering, inte ett allt-eller-inget-krav.
@@ -80,3 +80,5 @@ Det som skiljer en sajt som rankar bättre över tid från en som stagnerar.
 Hela listan är värd att gå igenom, men fyra punkter ger mest effekt per minut och är svårast att rätta i efterhand: en unik och genomtänkt title, en snabb och lätt hero-bild, en korrekt slug från start, och en inskickad sitemap. Får du bara med de fyra på varje sida har du redan gjort mer än de flesta.
 
 Resten bygger du på över tid. En Framer-sajt börjar med ett tekniskt försprång, men det är avbockningen av de här punkterna som avgör om försprånget faktiskt blir positioner i Google.
+
+Vill du inte bocka av listan själv är det värt att välja leverantör därefter: den som bygger sajten bör också äga punkterna i fas 2 och 4, annars hamnar de mellan stolarna. Vi går igenom hur du väljer en leverantör som klarar båda i [Framer- och SEO-byråer för svenska företag](/blog/framer-seo-byra-sverige.html).

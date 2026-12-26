@@ -3,7 +3,7 @@ slug: framer-seo-guide
 page_id: post5
 category: seo
 date: 2026-04-22
-date_modified: 2026-07-31
+date_modified: 2026-12-26
 date_display: 22 april 2026
 readtime: 10 min läsning
 thumbnail: thumb-framer-seo.svg
@@ -12,7 +12,7 @@ meta_title: "Framer SEO (2026): Så optimerar du sajten för Google"
 description: "Framer SEO 2026 — komplett guide till titlar, strukturerad data, Core Web Vitals och sitemap. Så får du Framer-sajten att ranka i Google."
 og_description: "Komplett guide till Framer SEO 2026 — titlar, strukturerad data, Core Web Vitals och sitemap."
 intro: "Framer har en stark SEO-grund direkt ur lådan — snabb leverans, ren HTML och inbyggda meta-verktyg. Men för att faktiskt ranka behöver du veta vilka inställningar som spelar roll. Den här guiden går igenom vad som gör en Framer-sajt sökmotorvänlig 2026."
-related: vad-ar-framer, framer-vs-wordpress
+related: vad-ar-framer, framer-vs-wordpress, framer-seo-byra-sverige
 faqs:
   - q: Kan en Framer-sajt ranka lika bra som en WordPress-sajt?
     a: Ja — och ofta bättre. Prestanda är en rankningssignal och Framer levererar snabbare sidor än de flesta WordPress-installationer utan extra optimering.
@@ -141,5 +141,7 @@ En pragmatisk ordning att arbeta i:
 - PageSpeed Insights kört på varje viktig sida.
 
 Vill du ha den som en avbockningsbar lista finns hela [Framer SEO-checklistan](/blog/framer-seo-checklista.html) med 24 punkter att gå igenom innan du publicerar.
+
+Ska någon annan göra arbetet åt dig är frågan snarare vem som klarar både Framer-hantverket och SEO:n i samma leverans — det är där skarven mellan designer och SEO-byrå brukar kosta pengar. Vi har gått igenom kriterier, testfrågor och prisnivåer i vår genomgång av [Framer- och SEO-byråer för svenska företag](/blog/framer-seo-byra-sverige.html).
 
 Gör du det konsekvent står sig Framer-sajter utmärkt i sökresultaten 2026.

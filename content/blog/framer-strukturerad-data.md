@@ -3,7 +3,7 @@ slug: framer-strukturerad-data
 page_id: post16
 category: seo
 date: 2026-07-31
-date_modified: 2026-07-31
+date_modified: 2026-12-26
 date_display: 31 juli 2026
 readtime: 9 min läsning
 thumbnail: thumb-framer-jsonld.svg
@@ -14,7 +14,7 @@ description: "Så lägger du till strukturerad data (JSON-LD) i Framer 2026 — 
 og_description: "Så lägger du till JSON-LD-schema i Framer — vilka scheman ger rich results, var du klistrar in dem, och hur du validerar."
 excerpt: "Vilka scheman ger rich results, hur du lägger in dem via custom code, och hur du validerar utan att bryta något."
 intro: "Strukturerad data är hur du berättar för Google exakt vad en sida innehåller — att det här är en artikel, det här en FAQ, det här ett företag. Rätt använt ger det rich results i sökresultatet. Framer har inget inbyggt schemaverktyg, men du lägger till JSON-LD via custom code. Så här gör du, schema för schema."
-related: framer-seo-guide, framer-seo-checklista
+related: framer-seo-guide, framer-seo-checklista, framer-seo-byra-sverige
 faqs:
   - q: Behöver jag strukturerad data om Framer redan lägger till metadata?
     a: Framer lägger till grundläggande meta och Open Graph automatiskt, men inte artikelspecifik strukturerad data som BlogPosting eller FAQPage. Vill du ha rich results som FAQ-dropdowns eller artikelhuvuden lägger du till JSON-LD själv.
@@ -99,3 +99,5 @@ Det här steget hoppar folk över, och det är just där det går fel. Felformat
 Kör varje ny sida genom [Googles Rich Results Test](https://search.google.com/test/rich-results). Den säger både om schemat är giltigt och vilka rich results sidan blir berättigad till. För en bredare kontroll finns [Schema Markup Validator](https://validator.schema.org). När sidan väl är live kan du följa upp under Förbättringar i Search Console, som rapporterar fel och varningar på skarpa sidor.
 
 Rätt strukturerad data är inte ett rankningstrick i sig, men det är skillnaden mellan en grå länk och en träff som tar plats och drar blicken till sig.
+
+Är det här mer teknik än du vill hantera själv är JSON-LD också en bra testfråga när du handlar upp: en leverantör som svarar att Framer sköter strukturerad data automatiskt har inte gjort det förut. Vi har samlat den och fler testfrågor i vår genomgång av [Framer- och SEO-byråer för svenska företag](/blog/framer-seo-byra-sverige.html).

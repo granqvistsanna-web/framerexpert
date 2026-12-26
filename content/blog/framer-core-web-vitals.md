@@ -3,7 +3,7 @@ slug: framer-core-web-vitals
 page_id: post17
 category: seo
 date: 2026-07-31
-date_modified: 2026-08-05
+date_modified: 2026-12-26
 date_display: 31 juli 2026
 readtime: 9 min läsning
 thumbnail: thumb-framer-cwv.svg
@@ -14,7 +14,7 @@ description: "Core Web Vitals i Framer 2026 — vad LCP, INP och CLS mäter, vad
 og_description: "Vad LCP, INP och CLS mäter, vad som sänker dem i Framer, och hur du får gröna värden på riktiga besökare."
 excerpt: "Vad LCP, INP och CLS mäter, vad som sänker värdena i Framer, och hur du får grönt på riktiga besökare."
 intro: "Framer ger dig bra Core Web Vitals nästan gratis — statiska sidor på ett CDN är en stark utgångspunkt. Men du kan sänka värdena själv med tunga bilder, för många animationer eller fel typsnittsinställning. Den här guiden går igenom de tre måtten och exakt vad som påverkar dem i just Framer."
-related: framer-seo-guide, framer-seo-checklista
+related: framer-seo-guide, framer-seo-checklista, framer-seo-byra-sverige
 faqs:
   - q: Har Framer bra Core Web Vitals som standard?
     a: Ja. Framer publicerar statisk HTML via ett globalt CDN, serverar bilder i WebP och AVIF och sätter font-display på sina egna typsnitt. De flesta Framer-sajter börjar med gröna värden — problemen uppstår när man lägger till tunga bilder eller animationer.
@@ -89,3 +89,5 @@ Arbeta i två steg. Använd [PageSpeed Insights](https://pagespeed.web.dev) för
 När sidan är live är det fältdatan som räknas. Öppna Core Web Vitals-rapporten i Google Search Console, som visar hur riktiga besökare upplever sajten över tid. Det är den siffran Google rankar på, och den släpar några veckor efter dina ändringar — så mät, vänta, mät igen.
 
 Framer ger dig ett försprång på Core Web Vitals. Din uppgift är enklare än på de flesta plattformar: inte att jaga gröna värden, utan att låta bli att förstöra dem.
+
+Och det är just därför det spelar roll vem som bygger: de flesta av fallgroparna ovan uppstår i designbeslut, inte i efterhandsoptimering. En leverantör som äger både bygget och SEO:n har incitament att inte lägga in dem från början — vi går igenom hur du känner igen en sådan i [Framer- och SEO-byråer för svenska företag](/blog/framer-seo-byra-sverige.html).
